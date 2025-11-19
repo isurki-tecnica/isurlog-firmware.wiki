@@ -13,7 +13,7 @@ Each analog input is protected by an automatic reset fuse.
 | **Passive Sensor** (External current loop) | Sensor (+) connects to **VDC**; Sensor (-) connects to the desired **AINx**. | ISURLOG's internal voltage regulator (VDC). |
 | **Active Sensor** (Internal current loop) | Sensor (+) connects to the desired **AINx**; Sensor (-) connects to **AGND**. | External power source. |
 
-
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ccabeb2f-c6dd-4bc8-85fa-0746ec9afa9a" />
 
 ## 2.2. Digital Input (State and Pulse Counter)
 
@@ -21,11 +21,16 @@ The ISURLOG features a dry contact digital input that can be used either as a st
 
 The connection is made using the following pins: **VIN** and **DINO**.
 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/f9f83053-95ca-49bb-8b1b-817f4d9b75b8" />
+
+
 ### Digital Status Indicator (LED DIN)
 
 The ISURLOG board includes a dedicated LED (**LED DIN**) that lights up continuously when the input is active (closed state).
 
 > **Power Optimization Warning:** To save energy in battery-powered applications, this LED can be easily disabled by removing the corresponding jumper on the PCB.
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/a97fe2fe-e05d-43b5-951b-4f221cda4b74" />
 
 ## 2.3. Modbus Input (RS485)
 
@@ -36,7 +41,7 @@ The connection uses the following pins:
 * **Communication:** **A** and **B** pins.
 * **Power:** Sensor power can be connected to the **5V** pin or the **VDC** pin (for the 6 to 24V range). Sensor negative should connect to **GND**.
 
-
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/bc4710a2-3eda-45a2-a879-afc8f00b5fb3" />
 
 ## 2.4. PT100 Temperature Sensor Input
 
@@ -55,13 +60,31 @@ Achieving an accurate reading requires **two steps** of configuration:
 | **3-Wire** | Join the **2/3 WIRE** and **3 WIRE** jumpers; leave the rest open. | Connect the two common wires (typically $\approx 2\Omega$) to **F+**. Connect the third wire (typically $100\Omega$) to **F-**. |
 | **4-Wire** | Join the **2/4 WIRE** jumper; leave the rest open. | Connect the pairs of common wires (typically $\approx 2\Omega$) together to **F+** and **F-**. |
 
-
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/8507c386-ffda-45c0-9d2b-34a3361a7928" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/ea516ab6-cc77-4a56-9e2f-903c79ab7a3d" />
 
 ## 2.5. Internal Sensors and Diagnostics
 
-The datalogger includes two internal features for monitoring and interaction:
+The datalogger includes two key internal features for monitoring and field interaction:
 
-* **BME680 Sensor:** Measures ambient temperature and humidity *inside* the enclosure. This acts as an early warning system for potential water ingress or component overheating.
-* **Hall Effect Switch:** Enables manual, contactless interaction using a magnet. This function offers two operational modes:
-    * **Immediate Read & Send:** Approaching the magnet for about one second forces an immediate reading and transmission cycle.
-    * **Bluetooth Diagnostics:** Holding the magnet for more than five seconds activates the Bluetooth interface and pairing mode for configuration via a mobile device.
+1.  **BME680 Sensor**
+    This sensor measures ambient **temperature and humidity** *inside* the enclosure. This acts as an **early warning system** for potential water ingress or component overheating, allowing for preventive maintenance.
+
+2.  **Hall Effect Switch (On-Demand Wake-up)**
+    The ISURLOG is equipped with a digital Hall effect switch that allows for **manual, instantaneous interaction** with the device using a magnet. This "on-demand wake-up" function offers two operational modes:
+
+    | Mode | Magnet Interaction | Datalogger Action |
+    | :--- | :--- | :--- |
+    | **Immediate Read & Send** | Hold the magnet near the sensor for approximately **one second**. | The datalogger exits low-power mode, performs a **complete cycle of sensor reading**, and **immediately transmits** the data to the platform, without waiting for the next scheduled interval. |
+    | **Bluetooth Diagnostics Mode** | Hold the magnet near the sensor for **more than five seconds**. | The ISURLOG activates its **Bluetooth interface** and enters pairing mode. This allows field personnel to connect directly for configurations and real-time sensor viewing. |
+
+#### Location
+
+The magnetic sensor is positioned on the **lower left corner** of the PCB board, adjacent to the analog input connector and the first battery compartment (counting from the left).
+
+![Captura de pantalla 2025-11-19 113937](https://github.com/user-attachments/assets/6d42e3dd-f92d-453b-bf86-865be5815cde)
+
+> **Note for IP67 Enclosure:** For ISURLOG dataloggers equipped with the IP67 enclosure, it is **not necessary to open the casing** for activation. The sensor is designed to be operated from the exterior by approaching a magnet to the **lower part of the left side panel** of the enclosure.
+
+<img width="238" height="270" alt="image" src="https://github.com/user-attachments/assets/6b452fa3-7b84-4bef-802e-67e048e90d90" />
+
