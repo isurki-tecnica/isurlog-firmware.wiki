@@ -16,7 +16,6 @@ This datalogger runs on an **optimized MicroPython firmware** for low power cons
 
 
 ---
-## 🔗 Quick Resources
 
 ## 🔗 Quick Resources
 
