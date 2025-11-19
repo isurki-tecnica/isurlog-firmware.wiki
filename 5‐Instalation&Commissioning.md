@@ -34,29 +34,7 @@ An optional ASA support accessory simplifies installation, allowing mounting wit
 * **Hole Distance (Center-to-Center):** 136 mm (width) x 96 mm (height).
 * **3D Model Link:** You can download the 3D print file for this accessory here: **[nVent Hoffman Easy Mount Bars](https://www.printables.com/model/1481289-nvent-hoffman-easy-mount-bars-install-without-open)**
 
-## 5.3. Power-Up Sequence
-
-Once the power system (batteries or external source) is correctly configured (refer to **3. Power Supply and Mounting**) and external sensors are connected, the device is ready for initial activation.
-
-### Step 1: Verify Antenna Connection
-
-Before switching on, it is crucial to verify that the communication antenna (LoRaWAN or NB-IoT) is correctly connected to the U.FL socket on the PCB to ensure reliable data transmission and prevent damage to the RF circuit.
-
-### Step 2: Locate the Switch
-
-Locate the **ON/OFF** switch on the PCB.
-
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/d9cbaf77-8af3-4b58-8058-a8eaa71fa5e9" />
-
-### Step 3: Power On
-
-Move the switch from the initial **OFF** position (left) to the **ON** position (right).
-
-### Step 4: Initial Activation Confirmation
-
-A few seconds after activation, the device's status LED (**BLINKY**) will begin to flash, indicating that the startup sequence has begun. Refer to **6. Datalogger Operation** for interpreting the LED patterns.
-
-## 5.4. Battery Removal and Insertion
+## 5.3. Battery Removal and Insertion
 
 For safety and to prevent damage to the batteries or the datalogger, follow these instructions:
 
@@ -86,3 +64,25 @@ For safety and to prevent damage to the batteries or the datalogger, follow thes
 <img width="440" alt="image" src="https://github.com/user-attachments/assets/b44541a6-4b97-4878-bc71-859bb95d07d3" />
 
 ---
+
+## 5.4. Power-Up Sequence
+
+Once the power system (batteries or external source) is correctly configured (refer to **3. Power Supply and Mounting**) and external sensors are connected, the device is ready for initial activation.
+
+### Step 1: Verify Antenna Connection
+
+Before switching on, it is crucial to verify that the communication antenna (LoRaWAN or NB-IoT) is correctly connected to the U.FL socket on the PCB to ensure reliable data transmission and prevent damage to the RF circuit.
+
+### Step 2: Locate the Switch
+
+Locate the **ON/OFF** switch on the PCB.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/d9cbaf77-8af3-4b58-8058-a8eaa71fa5e9" />
+
+### Step 3: Power On
+
+Move the switch from the initial **OFF** position (left) to the **ON** position (right).
+
+### Step 4: Initial Activation Confirmation
+
+A few seconds after activation, the device's status LED (**BLINKY**) will begin to flash, indicating that the startup sequence has begun. Refer to **6. Datalogger Operation** for interpreting the LED patterns.
