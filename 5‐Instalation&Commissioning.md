@@ -63,8 +63,6 @@ For safety and to prevent damage to the batteries or the datalogger, follow thes
 4.  **Insert Negative Pole:** Finally, insert the negative pole.
 <img width="440" alt="image" src="https://github.com/user-attachments/assets/b44541a6-4b97-4878-bc71-859bb95d07d3" />
 
----
-
 ## 5.4. Power-Up Sequence
 
 Once the power system (batteries or external source) is correctly configured (refer to **3. Power Supply and Mounting**) and external sensors are connected, the device is ready for initial activation.
@@ -86,3 +84,5 @@ Move the switch from the initial **OFF** position (left) to the **ON** position 
 ### Step 4: Initial Activation Confirmation
 
 A few seconds after activation, the device's status LED (**BLINKY**) will begin to flash, indicating that the startup sequence has begun. Refer to **6. Datalogger Operation** for interpreting the LED patterns.
+
+---
