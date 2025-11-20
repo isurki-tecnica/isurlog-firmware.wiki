@@ -6,13 +6,23 @@ The firmware is based on **MicroPython v1.25.0** and includes custom modificatio
 
 > ⚠️ **WARNING:** This project is derived from MicroPython v1.25.0 and includes custom modifications. While effort is made to maintain stability, it is subject to changes and and may differ from upstream MicroPython.
 
-## 1.1 Recommended Environment
+
+## 1.1 Supported Development Platforms
+
+The ISURLOG was designed to be compatible with various development platforms, including **ESP-IDF**, **MicroPython**, and **Arduino IDE**. However, it is important to note that **ISURKI guarantees full compatibility and total support only with MicroPython**.
+
+| Platform | Compatibility Status | Recommendation |
+| :--- | :--- | :--- |
+| **MicroPython** | **Fully Guaranteed and Supported** | **Highly Recommended** to maximize functionality. |
+| **ESP-IDF / Arduino IDE** | Compatibility depends on specific implementation and future updates; **full functionality is not guaranteed**. | Use is not discouraged, but ISURKI focuses on maintaining compatibility and offering continuous support only on MicroPython. |
+
+## 1.2 Recommended Environment
 
 The recommended build environment is **Ubuntu Linux**.
 
 For Windows users, native compilation is complex and **not recommended**. Please use the **Windows Subsystem for Linux (WSL)** and follow the Ubuntu instructions below for a more stable and straightforward setup.
 
-## 1.2 Build Instructions (Ubuntu / WSL)
+## 1.3 Build Instructions (Ubuntu / WSL)
 
 ### Step 1: Install System Dependencies
 
@@ -87,7 +97,7 @@ make submodules
 make BOARD=ESP32_GENERIC BOARD_VARIANT=SPIRAM
 ```
 
-## 1.3 Output Files
+## 1.4 Output Files
 
 ### Firmware Binary Location
 
