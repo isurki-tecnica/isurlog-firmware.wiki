@@ -1,8 +1,8 @@
-# 5. Contribution Guide
+# 7. Contribution Guide
 
 The **ISURLOG** firmware is an open-source project, and we welcome contributions from the community! Whether you are providing a simple bug fix, suggesting a new feature, or optimizing power consumption routines, your help is highly valued.
 
-## 5.1 Ways to Contribute
+## 7.1 Ways to Contribute
 
 We accept contributions in the following areas:
 
@@ -12,7 +12,7 @@ We accept contributions in the following areas:
 * **Feature Requests:** Suggestions for future functionality or hardware integration.
 * **Hardware (Printables):** Providing new or improved accessories, mounts, or enclosures for the datalogger.
 
-## 5.2 Prerequisites for Code Submission
+## 7.2 Prerequisites for Code Submission
 
 Before submitting a **Pull Request (PR)**, please ensure you meet the following requirements:
 
@@ -21,7 +21,7 @@ Before submitting a **Pull Request (PR)**, please ensure you meet the following 
 3.  **Code Quality:** Adhere to Python/MicroPython coding standards (e.g., PEP 8 where applicable).
 4.  **Test Locally:** The code must successfully compile and run without errors on your physical **ISURLOG** device.
 
-## 5.3 The Contribution Process
+## 7.3 The Contribution Process
 
 Follow these steps for a clean and efficient contribution:
 
@@ -47,7 +47,7 @@ Commit your changes frequently with descriptive commit messages (e.g., "FIX: Cor
 
 1. PR Description: Clearly describe the problem solved or the feature added. Include details on how you tested the change.
 
-## 5.4 Using the Issues Tracker
+## 7.4 Using the Issues Tracker
 
 Please use the GitHub Issues tab for the following purposes:
 
