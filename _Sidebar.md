@@ -11,7 +11,7 @@
 * [5. Installation and Commissioning](5-Installation-and-Commissioning) 🚧
 * [6. Datalogger Operation](6-Datalogger-Operation) (COMPLETE)
 * [7. IsurDASH Platform](7-IsurDASH-Platform) 🚧
-* [Reference Configuration Parameters](Reference-Configuration-Parameters) 🚧
+* [8. Reference Configuration Parameters](8-Reference-Configuration-Parameters) 🚧
 
 
 ## 💻 MODULE B: FIRMWARE DEVELOPMENT
