@@ -144,7 +144,7 @@ The section on the right presents a list of all sensors (digital, analog, Modbus
 * Edit the configuration of an existing sensor.
 * Delete a sensor that is no longer being used.
 
-> **For detailed information on the meaning and impact of each parameter, please refer to the dedicated section: [8 Reference Configuration Parameters](Reference-Configuration-Parameters).**
+> **For detailed information on the meaning and impact of each parameter, please refer to the dedicated section: [8-Reference-Configuration-Parameters](Reference-Configuration-Parameters).**
 
 <img width="1000" alt="IsurDASH Device Configuration Screenshot" src="https://github.com/user-attachments/assets/06d5a915-8baf-44ea-87c5-dc707d799b7a" />
 
