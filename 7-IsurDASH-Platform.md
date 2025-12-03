@@ -148,6 +148,12 @@ The section on the right presents a list of all sensors (digital, analog, Modbus
 
 <img width="1000" alt="IsurDASH Device Configuration Screenshot" src="https://github.com/user-attachments/assets/06d5a915-8baf-44ea-87c5-dc707d799b7a" />
 
+#### Virtual Variables (Calculated Metrics)
+
+> The platform allows users to create **virtual variables** in addition to the list of physical sensors. Virtual variables are metrics that the ISURLOG does not read directly; rather, they are obtained by applying a **mathematical formula** to the data from the physical sensors (digital, analog, Modbus, etc.) already configured. This enables users to calculate complex metrics, such as **flow rate based on level**, or **flow rate based on level and velocity**, directly within the platform.
+
+<img width="600" alt="IsurDASH Virtual Variable configuration" src="https://github.com/user-attachments/assets/e48178e8-9891-4761-8bf0-d352b8c6c3e6" />
+
 ### 7.3.5. Local Bluetooth Connection
 
 In addition to standard NB-IoT or LoRaWAN communication, the ISURLOG features a local **Bluetooth Low Energy (BLE)** connection mode. This functionality is extremely useful for tasks such as installation, maintenance, or sensor calibration, as it allows for continuous, real-time interaction with the device.
