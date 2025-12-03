@@ -5,7 +5,7 @@
 ## 🛠️ MODULE A: USE AND HARDWARE
 *(Operational Manual and IsurDASH Platform)*
 
-* [2. Sensor Connections](2-Sensor-Connections) (COMPLETE)
+* [2. Sensor Connections](2-Sensor-Connections)
 * [3. Power Supply and Mounting](3-Power-Supply-and-Mounting) 🚧
 * [4. Communications](4-Communications) (COMPLETE)
 * [5. Installation and Commissioning](5-Installation-and-Commissioning) 🚧
