@@ -6,7 +6,7 @@
 *(Operational Manual and IsurDASH Platform)*
 
 * [2. Sensor Connections](2-Sensor-Connections)
-* [3. Power Supply and Mounting](3-Power-Supply-and-Mounting) 🚧
+* [3. Power Supply Methods](3-Power-Supply-Methods) 🚧
 * [4. Communications](4-Communications)
 * [5. Installation and Commissioning](5-Installation-and-Commissioning)
 * [6. Datalogger Operation](6-Datalogger-Operation)
