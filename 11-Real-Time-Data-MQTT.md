@@ -153,7 +153,7 @@ This payload contains a timestamp followed by four sensor readings. The client a
 
 ## 11.6 Reference Implementation
 
-A complete Python script demonstrating the connection (for both NB-IoT and LoRaWAN devices), subscription, and payload decoding logic described in this section is provided in the accompanying file: `isurlog_mqtt_example.py`.
+A complete Python script demonstrating the connection (for both NB-IoT and LoRaWAN devices), subscription, and payload decoding logic described in this section is provided in the accompanying file: **[isurlog_mqtt_example.py](https://github.com/isurki-tecnica/isurlog-firmware/blob/main/data_integration/isurlog_mqtt_example.py)**.
 
 > **Dependency Note:** The script requires the accompanying library file, **`IsurlogLPP.py`**, to handle the decoding and calculation of sensor values from the raw Cayenne LPP payload format. Both files must be present in the same directory for the example to run.
 
