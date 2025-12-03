@@ -108,3 +108,69 @@ This section details the configuration of the digital input on the **ISURLOG**. 
     * **Description:** This is a checkbox field. If activated, a low-value alarm will force an **immediate data transmission** when the Logging Mode is set to "**Conditional**".
 * **Activate High Alarm Condition:**
     * **Description:** This is a checkbox field. If activated, a high-value alarm will force an **immediate transmission** when the Logging Mode is set to "**Conditional**".
+
+### Modbus Inputs (RS485)
+
+This section allows configuring readings from external devices that utilize the Modbus RTU protocol via the **ISURLOG's** RS485 interface.
+
+> **Note:** For the physical wiring scheme of the sensors to the RS485 bus, the user should consult the **2. Sensor Connections** section.
+
+#### Modbus Parameters
+
+* **Modbus Input Number:**
+    * **Description:** A virtual identifier for a Modbus reading (the **ISURLOG** admits up to 4). It is important to note that although multiple inputs can be configured, all Modbus sensors are physically connected to the same RS485 bus.
+* **Pre-acquisition Time:**
+    * **Description:** Defines a waiting time in milliseconds (ms) from when the **ISURLOG** powers the external sensors until it starts Modbus communication. This is useful to allow time for Modbus slaves to start up and stabilize.
+* **Description:**
+    * **Description:** A name or descriptive text to identify this reading in the platform (e.g., "Pump 1 Status," "Chlorine Analyzer").
+* **Units:**
+    * **Description:** The units in which the read value will be displayed (e.g., "RPM," "mg/L," "Status").
+* **Slave Address:**
+    * **Description:** The ID address of the Modbus slave device on the RS485 bus, typically a value between 1 and 247.
+* **Register Address:**
+    * **Description:** The address of the specific register to be read within the slave device.
+* **Function Code:**
+    * **Description:** The Modbus function code that will be used for the reading. Possible values are 1 (Read Coils), 2 (Read Discrete Inputs), 3 (Read Holding Registers), or 4 (Read Input Registers).
+* **IEEE754 Register:**
+    * **Description:** This is a checkbox field. It must be activated if the value to be read occupies two consecutive registers and is encoded in the 32-bit IEEE 754 floating-point format.
+* **Number of Decimals:**
+    * **Description:** Applies a division factor to the numerical values read to position the decimal point. The value read is divided by 10 raised to this number.
+    * **Example:** If the device returns 2530 and 2 decimals are configured, the final value will be 25.30 (because $2530 / 10^2 = 25.30$).
+* **Offset:**
+    * **Description:** A numerical value that is added or subtracted from the read value (already adjusted by the decimals) to perform a final calibration or adjustment.
+* **Mode:**
+    * **Description:** Defines how the Offset is applied to the value.
+    * **Options:**
+        * **Direct:** The final value is calculated as: (Read Value) - Offset.
+        * **Inverse:** The final value is calculated as: Offset - (Read Value).
+* **Low Alarm:**
+    * **Description:** Defines the lower numerical threshold. If the final measured value (the state, or the pulses multiplied by their value) falls below this threshold, an alarm will be recorded.
+* **High Alarm:**
+    * **Description:** Defines the upper numerical threshold. If the final measured value exceeds this threshold, an alarm will be recorded.
+* **Activate High Alarm:**
+    * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.
+* **Activate Low Alarm Condition:**
+    * **Description:** This is a checkbox field. If activated, a low-value alarm will force an **immediate data transmission** when the Logging Mode is set to "**Conditional**".
+* **Activate High Alarm Condition:**
+    * **Description:** This is a checkbox field. If activated, a high-value alarm will force an **immediate transmission** when the Logging Mode is set to "**Conditional**".
+
+### PT100 Temperature Sensor
+
+This section details the parameters for configuring the input for PT100 temperature probes.
+
+> **Note:** For the physical connection scheme and the probe's hardware configuration, the user should consult the **2. Sensor Connections** section (specifically the PT100 subsection).
+
+#### PT100 Parameters
+
+* **Number of Wires:**
+    * **Description:** Allows selecting the configuration of the PT100 temperature probe according to the number of wires it utilizes.
+    * **Options:** 2, 3, or 4 wires.
+
+> **Important Note:** The wire count configuration must be performed both in **software** (via this parameter) and in **hardware** (by soldering jumpers on the PCB board). Both settings must match to ensure an accurate reading.
+
+* **Low Alarm:**
+    * **Description:** Defines the minimum temperature threshold. If the measured temperature falls below this value, an alarm will be recorded.
+    * **Units:** Degrees Celsius ($^\circ$C).
+* **High Alarm:**
+    * **Description:** Defines the maximum temperature threshold. If the measured temperature exceeds this value, an alarm will be recorded.
+    * **Units:** Degrees Celsius ($^\circ$C).
