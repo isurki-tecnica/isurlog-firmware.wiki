@@ -24,3 +24,10 @@
 * [5. Advanced NB-IoT Modem Guide](5-Advanced-NB-IoT-Modem-Guide) 🚧
 * [6. Advanced LoRaWAN Modem Guide](6-Advanced-LoRaWAN-Modem-Guide) 🚧
 * [7. Contribution Guide](7-Contribution-Guide) 🚧
+
+## ☁️ MODULE C: DATA INTEGRATION & APIs
+*(System Integrators / Backend)*
+
+* [9. Data Access Overview](9-Data-Access-Overview) 🚧
+* [10. Historical Data (InfluxDB)](10-Historical-Data-InfluxDB) 🚧
+* [11. Real-Time Data (MQTT)](11-Real-Time-Data-MQTT) 🚧
