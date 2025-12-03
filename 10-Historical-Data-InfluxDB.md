@@ -46,4 +46,4 @@ This section provides the mapping between the physical and virtual inputs of the
 
 ## 10.5 Reference Implementation
 
-A complete Python script demonstrating how to connect to the InfluxDB API and query the last known values for a specific device is provided in the accompanying file: `influx_query_example.py`.
+A complete Python script demonstrating how to connect to the InfluxDB API and query the last known values for a specific device is provided in the accompanying file: **[influx_query_example.py](https://github.com/isurki-tecnica/isurlog-firmware/blob/main/data_integration/influx_query_example.py)**.
