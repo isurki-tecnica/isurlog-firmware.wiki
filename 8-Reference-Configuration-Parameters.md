@@ -102,6 +102,8 @@ This section details the configuration of the digital input on the **ISURLOG**. 
     * **Description:** Defines the lower numerical threshold. If the final measured value (the state, or the pulses multiplied by their value) falls below this threshold, an alarm will be recorded.
 * **High Alarm:**
     * **Description:** Defines the upper numerical threshold. If the final measured value exceeds this threshold, an alarm will be recorded.
+* **Activate Low Alarm:**
+    * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.".
 * **Activate High Alarm:**
     * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.
 * **Activate Low Alarm Condition:**
@@ -147,6 +149,8 @@ This section allows configuring readings from external devices that utilize the 
     * **Description:** Defines the lower numerical threshold. If the final measured value (the state, or the pulses multiplied by their value) falls below this threshold, an alarm will be recorded.
 * **High Alarm:**
     * **Description:** Defines the upper numerical threshold. If the final measured value exceeds this threshold, an alarm will be recorded.
+* **Activate Low Alarm:**
+    * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.".
 * **Activate High Alarm:**
     * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.
 * **Activate Low Alarm Condition:**
@@ -170,7 +174,16 @@ This section details the parameters for configuring the input for PT100 temperat
 
 * **Low Alarm:**
     * **Description:** Defines the minimum temperature threshold. If the measured temperature falls below this value, an alarm will be recorded.
-    * **Units:** Degrees Celsius ($^\circ$C).
+    * **Units:** Degrees Celsius (ºC).
 * **High Alarm:**
     * **Description:** Defines the maximum temperature threshold. If the measured temperature exceeds this value, an alarm will be recorded.
-    * **Units:** Degrees Celsius ($^\circ$C).
+    * **Units:** Degrees Celsius (ºC).
+
+* **Activate Low Alarm:**
+    * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.".
+* **Activate High Alarm:**
+    * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.
+* **Activate Low Alarm Condition:**
+    * **Description:** This is a checkbox field. If activated, a low-value alarm will force an **immediate data transmission** when the Logging Mode is set to "**Conditional**".
+* **Activate High Alarm Condition:**
+    * **Description:** This is a checkbox field. If activated, a high-value alarm will force an **immediate transmission** when the Logging Mode is set to "**Conditional**".
