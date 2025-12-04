@@ -83,6 +83,6 @@ Move the switch from the initial **OFF** position (left) to the **ON** position 
 
 ### Step 4: Initial Activation Confirmation
 
-A few seconds after activation, the device's status LED (**BLINKY**) will begin to flash, indicating that the startup sequence has begun. Refer to **6. Datalogger Operation** for interpreting the LED patterns.
+A few seconds after activation, the device's status LED (**BLINKY**) will begin to flash, indicating that the startup sequence has begun. Refer to [6. Datalogger Operation](6-Datalogger-Operation) for interpreting the LED patterns.
 
 ---
