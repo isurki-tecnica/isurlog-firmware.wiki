@@ -16,7 +16,7 @@ This datalogger runs on an **optimized MicroPython firmware** for low power cons
 | 🛠️ **OPERATION & HARDWARE (End User / Installer)** | 💻 **CODE & FIRMWARE (Developer / Contributor)** |
 | :--- | :--- |
 | **I just received the ISURLOG:** This section contains the official documentation for physical installation, sensor setup (4-20mA, Modbus), field diagnostics, and usage of the cloud platform, **IsurDASH**. | **I want to modify the MicroPython firmware:** This section provides all the technical information needed to set up your build environment (Ubuntu/WSL), compile the MicroPython binary, understand the code architecture, and start contributing. |
-| **Start Here:** [2. Sensor Connections](2-Sensor-Connections) | **Start Here:** [1. Build Environment Setup](1-Entorno-de-Compilacion) |
+| **Start Here:** [2. Sensor Connections](2-Sensor-Connections) | **Start Here:** [1. Build Environment Setup](1-Build-Environment-Setup) |
 
 
 ---
