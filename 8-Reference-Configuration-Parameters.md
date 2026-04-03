@@ -23,7 +23,7 @@ These parameters affect the global behavior of the datalogger.
 
 * **Description:** Defines the size of the data packet (payload) that the ISURLOG transmits. This value must be adjusted to ensure it is large enough to accommodate all currently activated sensors. Selecting a smaller payload size is more efficient as it allows the device to accumulate a higher number of records in its internal RAM before performing an upload to the cloud. The user can select between 32, 64, 128 and 256 bytes. To optimize the payload size, please refer to the following table:
 
-| Sensor Name | Channel | Type (Hex) | Size (bytes) | Value Calculation |
+| Sensor Name | Size (bytes) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Digital Input** | 6 bytes |
 | **Analog Input** | 8 bytes |
