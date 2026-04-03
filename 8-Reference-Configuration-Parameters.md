@@ -138,6 +138,14 @@ This section allows configuring readings from external devices that utilize the 
 
 * **Modbus Input Number:**
     * **Description:** A virtual identifier for a Modbus reading (the **ISURLOG** admits up to 4). It is important to note that although multiple inputs can be configured, all Modbus sensors are physically connected to the same RS485 bus.
+* **Baudrate:**
+    * **Description:** Defines the baudrate for modbus communication.
+* **Data bits:**
+    * **Description:** Defines the data bits for modbus communication.
+* **Stop bits:**
+    * **Description:** Defines the stop bits for modbus communication.
+* **Parity:**
+    * **Description:** Defines the parity for modbus communication.
 * **Pre-acquisition Time:**
     * **Description:** Defines a waiting time in milliseconds (ms) from when the **ISURLOG** powers the external sensors until it starts Modbus communication. This is useful to allow time for Modbus slaves to start up and stabilize.
 * **Description:**
