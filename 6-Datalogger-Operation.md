@@ -8,7 +8,7 @@ This mode allows field personnel to interact directly with the ISURLOG via a loc
 
 ### 1. Activation
 
-By approaching and holding a magnet on the magnetic sensor zone (refer to **2. Sensor Connections** for details), the ISURLOG immediately wakes up and enters this special mode. The BLINKY status LED will begin to flash with a distinct pattern to indicate it is ready (refer to **6.2. Field Diagnostics (LED BLINKY)**).
+By approaching and holding a magnet on the magnetic sensor zone (refer to **2. Sensor Connections** for details), the ISURLOG immediately wakes up and enters this special mode. The STATUS status LED will begin to flash with a distinct pattern to indicate it is ready (refer to **6.2. Field Diagnostics (LED STATUS )**).
 
 ### 2. Connection Wait
 
@@ -57,22 +57,22 @@ In this mode, a critical alarm will **always** force a connection and an immedia
 
 After completing its task (whether only storing, or storing and transmitting), the **ISURLOG** turns off all non-essential components and enters an ultra-low-power deep sleep mode. It will remain in this state until the internal timer indicates it is time to wake up for the next cycle, or until it is manually activated by the magnet.
 
-## 6.3. Field Diagnostics (LED BLINKY)
+## 6.3. Field Diagnostics (LED STATUS)
 
-The ISURLOG is equipped with an ultra-low-consumption green LED, identified on the PCB as "**BLINKY**", which serves as a visual indicator to communicate the device's current status and activity.
+The ISURLOG is equipped with an ultra-low-consumption green LED, identified on the PCB as "**STATUS**", which serves as a visual indicator to communicate the device's current status and activity.
 
 This indicator is located in the upper right corner of the PCB, right next to the **RESET button**.
 
 In ISURLOG models with a transparent cover, the LED is visible from the outside; however, in versions with an opaque cover, the lid must be opened to observe it. Due to its ultra-low consumption design to maximize battery life, the intensity of the LED is moderate, which may make it difficult to visualize under direct sunlight.
 
-<img width="400" alt="Location of the BLINKY status LED on the PCB next to the RESET button" src="https://github.com/user-attachments/assets/3fffc278-bad3-4fbd-b781-9ae6618d5276" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/73eeaab7-4f43-45ff-8e3c-9c4b8fae2634" />
 
 
 ### LED Patterns and their Meanings
 
-Observing the BLINKY pattern is the fastest way to diagnose the datalogger's behavior in the field without establishing a connection.
+Observing the STATUS pattern is the fastest way to diagnose the datalogger's behavior in the field without establishing a connection.
 
-| ISURLOG Status | BLINKY LED Pattern |
+| ISURLOG Status | STATUS LED Pattern |
 | :--- | :--- |
 | **Low Power Mode (Battery OK)** | One short flash every 10 seconds. |
 | **Low Power Mode (Battery < 3600mV)** | One short and spaced flash every 20 seconds. |
