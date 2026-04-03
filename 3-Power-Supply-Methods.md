@@ -55,7 +55,7 @@ For power only with batteries, the following configuration is needed:
 For exclusively external power, the following configuration is needed:
 
 * **Charger:** deactivated
-* **MPPC:**:
+* **MPPC:**
     * 5V deactivated
     * 1.5V deactivated
     * 0.3V deactivated
@@ -72,7 +72,7 @@ For power with batteries + external power, the following configuration is needed
 * **MPPC:** It is necessary to select **only one** of the three available input voltages.
     * 5V: activated if the external power supply voltage is 5V, deactivated otherwise.
     * 1.5V: activated if the external power supply voltage is 1.5V, deactivated otherwise.
-    * 0.5V: activated if the external power supply voltage is 0.5V, deactivated otherwise.
+    * 0.3V: activated if the external power supply voltage is 0.5V, deactivated otherwise.
 * **I SENSE:** ON Position
 * **PWR IN:**
     * For external power via the USB port, it is necessary to unite pin 1 and pin 2 of the jumper PWR IN, which is the **USB position**.
