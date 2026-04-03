@@ -83,7 +83,7 @@ The datalogger includes two key internal features for monitoring and field inter
 
 The magnetic sensor is positioned on the **lower left corner** of the PCB board, adjacent to the analog input connector and the first battery compartment (counting from the left).
 
-![Captura de pantalla 2025-11-19 113937](https://github.com/user-attachments/assets/6d42e3dd-f92d-453b-bf86-865be5815cde)
+<img width="468" height="642" alt="image" src="https://github.com/user-attachments/assets/494a1a27-4fdc-46e1-9b30-22ff1bb1f7db" />
 
 > **Note for IP67 Enclosure:** For ISURLOG dataloggers equipped with the IP67 enclosure, it is **not necessary to open the casing** for activation. The sensor is designed to be operated from the exterior by approaching a magnet to the **lower part of the left side panel** of the enclosure.
 
