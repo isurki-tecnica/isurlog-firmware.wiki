@@ -7,9 +7,7 @@
 The ISURLOG datalogger is a highly versatile **ESP32-based** device that integrates multiple functionalities for data acquisition and logging in diverse environments. It is a complete and efficient solution for monitoring industrial signals (4-20mA, Modbus RS485, PT100) with advanced connectivity (NB-IoT/LoRaWAN, Wi-Fi, and Bluetooth).
 This datalogger runs on an **optimized MicroPython firmware** for low power consumption ($20\mu A$ in sleep mode), making it ideal for battery-powered applications.
 
-
-<img width="838" height="728" alt="image" src="https://github.com/user-attachments/assets/4768eede-c535-41a5-94a9-667aa97c8cd8" />
-
+<img width="884" height="780" alt="image" src="https://github.com/user-attachments/assets/4be1fa6c-7ba7-4fdd-be0a-4e7674c6d20d" />
 
 ## 🧭 Audience Selector: Where to Begin
 
