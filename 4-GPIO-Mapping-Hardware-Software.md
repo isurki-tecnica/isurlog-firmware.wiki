@@ -54,7 +54,7 @@ These GPIOs control the main power regulators and communication modules, allowin
 | **GPIO12** | SCK | SCK Pin MAX31865 module. |
 | **GPIO15** | NSS | Chip select MAX31865 module. |
 
-### I2C Line (Shared between RV-3028, ADS1115, MAX17048, LIS2DH12, 24LC1025, MCP23008 and SHT30)
+### I2C Line (Shared between RV-3028, ADS1115, MAX17048, LIS2DH12, 24LC1025, MCP23008, MCP4017 and SHT30)
 
 | Pin | Function | Description |
 | :--- | :--- | :--- |
