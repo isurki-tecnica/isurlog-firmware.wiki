@@ -26,7 +26,7 @@ The device can be powered externally without batteries. The power source must pr
     2.  **Pressure Terminals (PIN 5V MAX):** The last two pressure terminals on the lower right.
 * **Caution:** **Do not use the USB-C port and the pressure terminals simultaneously as power sources**.
 
-<img width="600" alt="Isurlog external power supply" src="https://github.com/user-attachments/assets/4072e4a3-cd6c-41b8-bf27-189c682b8247" />
+<img width="883" height="789" alt="image" src="https://github.com/user-attachments/assets/db4e7993-f1ae-4bf9-9878-b7042958b229" />
 
 ### Option 3: Batteries + External Power (Hybrid Mode)
 
