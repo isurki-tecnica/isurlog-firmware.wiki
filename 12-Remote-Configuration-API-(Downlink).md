@@ -93,6 +93,3 @@ This comprehensive table defines all available remote configuration functions, t
 
 ---
 
-¡Excelente! Con esto, el **Módulo C: DATA INTEGRATION & APIs** está ahora **completamente terminado**.
-
-El siguiente y último paso pendiente de tu plan de Wiki es la guía para el modem **LoRaWAN (RAK3172)**, que será la página **`6. Advanced LoRaWAN Modem Guide`**. ¿Deseas que continuemos con la redacción de esa guía ahora?
