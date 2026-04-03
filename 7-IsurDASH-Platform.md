@@ -91,8 +91,7 @@ To register a new **ISURLOG** datalogger on the platform, the user must follow t
     * **Identifier:** The device's serial number, which is found on the exterior label. It must be entered in the format **c-XXX** (e.g., c-567).
     * **Security Code:** A unique validation code to ensure that only the equipment owner can register it. This code is obtained from the text on the **QR label** printed on the ISURLOG's PCB board itself.
 
-<img width="600" alt="Location of the QR code on the ISURLOG PCB for obtaining the Security Code" src="https://github.com/user-attachments/assets/f7d2f2a3-356e-4a0a-b273-ea886cddc68c" />
-
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/bd02455e-aef7-4b8b-8256-15ead93d31e3" />
 
 ### 7.3.3. Device Visualization and Status
 
