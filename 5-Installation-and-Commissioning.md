@@ -75,7 +75,7 @@ Before switching on, it is crucial to verify that the communication antenna (LoR
 
 Locate the **ON/OFF** switch on the PCB.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/d9cbaf77-8af3-4b58-8058-a8eaa71fa5e9" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/373aa077-410e-4022-9c54-e6557895c58e" />
 
 ### Step 3: Power On
 
