@@ -61,8 +61,8 @@ Achieving an accurate reading requires **two steps** of configuration:
 | **3-Wire** | Join the **2/3 WIRE** and **3 WIRE** jumpers; leave the rest open. | Connect the two common wires (typically $\approx 2\Omega$) to **F+**. Connect the third wire (typically $100\Omega$) to **F-**. |
 | **4-Wire** | Join the **2/4 WIRE** jumper; leave the rest open. | Connect the pairs of common wires (typically $\approx 2\Omega$) together to **F+** and **F-**. |
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/8507c386-ffda-45c0-9d2b-34a3361a7928" />
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/ea516ab6-cc77-4a56-9e2f-903c79ab7a3d" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/0311a036-dcd1-415b-930b-7f829c3b5be5" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/457cdfa4-39c0-447d-a125-04248dd6f129" />
 
 ## 2.5. Internal Sensors and Diagnostics
 
