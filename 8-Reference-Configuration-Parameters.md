@@ -213,9 +213,47 @@ This section details the parameters for configuring the input for PT100 temperat
 * **Activate High Alarm Condition:**
     * **Description:** This is a checkbox field. If activated, a high-value alarm will force an **immediate transmission** when the Logging Mode is set to "**Conditional**".
 
-### Internal BME680 Sensor (Temperature and Humidity)
+### Internal Temperature and Humidity Sensor (SHT30)
 
 These parameters configure the alarms for the temperature and humidity sensor integrated onto the **ISURLOG** board itself.
+
+#### Temperature Parameters
+
+* **Low Temperature Alarm:**
+    * **Description:** Defines the minimum temperature threshold. If the temperature measured by the internal sensor falls below this value, an alarm event will be recorded.
+    * **Units:** Degrees Celsius (ºC).
+* **High Temperature Alarm:**
+    * **Description:** Defines the maximum temperature threshold. If the temperature measured exceeds this value, an alarm event will be recorded.
+    * **Units:** Degrees Celsius (ºC).
+* **Activate Low Temperature  Alarm:**
+    * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.".
+* **Activate High Temperature  Alarm:**
+    * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.
+* **Activate Low Temperature Alarm Condition:**
+    * **Description:** This is a checkbox field (activated/deactivated). If activated, a low temperature alarm will contribute to the general alarm condition that forces an **immediate transmission** when the Logging Mode is set to "**Conditional**". If deactivated, the alarm event will only be informative.
+* **Activate High Temperature Alarm Condition:**
+    * **Description:** This is a checkbox field. If activated, a high temperature alarm will force an **immediate transmission** in the Logging Mode set to "**Conditional**". If deactivated, the alarm will only be informative.
+
+#### Humidity Parameters
+
+* **Low Humidity Alarm:**
+    * **Description:** Defines the minimum relative humidity threshold. If the measured humidity falls below this value, an alarm event will be recorded.
+    * **Units:** Relative Humidity Percentage (%RH).
+* **High Humidity Alarm:**
+    * **Description:** Defines the maximum relative humidity threshold. If the measured humidity exceeds this value, an alarm event will be recorded.
+    * **Units:** Relative Humidity Percentage (%RH).
+* **Activate Low Humidity Alarm:**
+    * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.".
+* **Activate High Humidity Alarm:**
+    * **Description:** This is a checkbox field. If activated, the system will send an alarm notification via the configured text/messaging options (SMS, Telegram, Email) *in addition* to recording the alarm on the platform. This is independent of the "Conditional" Logging Mode transmission.
+* **Activate Low Humidity Alarm Condition:**
+    * **Description:** This is a checkbox field. When activated, a low humidity alarm will force an **immediate transmission** in the Logging Mode set to "**Conditional**".
+* **Activate High Humidity Alarm Condition:**
+    * **Description:** This is a checkbox field. When activated, a high humidity alarm will force an **immediate transmission** in the Logging Mode set to "**Conditional**".
+
+### External Temperature and Humidity Sensor (BME280)
+
+These parameters configure the alarms for the external temperature and humidity sensor connected via I2C the **ISURLOG**.
 
 #### Temperature Parameters
 
