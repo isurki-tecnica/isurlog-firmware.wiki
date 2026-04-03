@@ -30,7 +30,8 @@ The ISURLOG board includes a dedicated LED (**LED DIN**) that lights up continuo
 
 > **Power Optimization Warning:** To save energy in battery-powered applications, this LED can be easily disabled by removing the corresponding jumper on the PCB.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/a97fe2fe-e05d-43b5-951b-4f221cda4b74" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/d6a92bb3-88f7-4b0f-b504-d35576e86f42" />
+
 
 ## 2.3. Modbus Input (RS485)
 
