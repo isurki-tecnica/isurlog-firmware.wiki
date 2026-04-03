@@ -15,7 +15,7 @@ The device has five battery holders on its upper part to accommodate a maximum o
 * **Polarity Warning:** The batteries must be placed respecting the polarities indicated on the PCB. **Failure to respect the polarity could irreparably damage the PCB**.
 * **Safety Requirement:** It is important that all batteries connected to an ISURLOG have the same level of charge (same voltage).
 
-<img width="800" height="784" alt="image" src="https://github.com/user-attachments/assets/8e90a349-1e47-4874-8f64-3ecd5bec3482" />
+<img width="880" alt="image" src="https://github.com/user-attachments/assets/f49275ad-e760-4131-a10b-479e7d8dd19f" />
 
 ### Option 2: External Power Only
 
