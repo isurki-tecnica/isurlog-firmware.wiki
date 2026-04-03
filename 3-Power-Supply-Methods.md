@@ -84,4 +84,4 @@ The **MPPC (Maximum Power Point Control)** input setting, used in Hybrid Mode, a
 
 * **5V Input:** This external power supply can be a **5V solar panel** (equipped with a regulator, as many panels produce high voltage peaks even if the nominal voltage is 5V) or a standard **5V charger**.
 * **1.5V Input:** This input voltage is typically compatible with a **micro solar panel**.
-* **0.5V Input:** This ultra-low voltage is often used with a **TEG (Thermoelectric Generator)**, making the device suitable for energy harvesting applications.
+* **0.3V Input:** This ultra-low voltage is often used with a **TEG (Thermoelectric Generator)**, making the device suitable for energy harvesting applications.
