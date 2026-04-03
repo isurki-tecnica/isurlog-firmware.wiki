@@ -13,7 +13,7 @@ Each analog input is protected by an automatic reset fuse.
 | **Passive Sensor** (External current loop) | Sensor (+) connects to **VDC**; Sensor (-) connects to the desired **AINx**. | ISURLOG's internal voltage regulator (VDC). |
 | **Active Sensor** (Internal current loop) | Sensor (+) connects to the desired **AINx**; Sensor (-) connects to **AGND**. | External power source. |
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/ccabeb2f-c6dd-4bc8-85fa-0746ec9afa9a" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bd0100e6-ae60-4323-acdf-64f56cb4b5e8" />
 
 ## 2.2. Digital Input (State and Pulse Counter)
 
