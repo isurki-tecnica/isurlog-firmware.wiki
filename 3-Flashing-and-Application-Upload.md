@@ -6,8 +6,6 @@ This guide covers the two distinct steps required for setting up the ISURLOG dev
 
 The ISURLOG board does **not** include an integrated USB-to-UART converter. Developers must use an **external UART TTL to USB converter** (like the following) to communicate with and flash the ESP32.
 
-
-
 ### Key PCB Components
 
 Identify the necessary buttons and the serial programming port (UART) on the **ISURLOG** PCB:
@@ -15,7 +13,7 @@ Identify the necessary buttons and the serial programming port (UART) on the **I
 * **Buttons:** RESET and BOOT.
 * **Programming Port:** The UART port, labeled "**ESP**".
 
-<img width="1000" alt="Location of the RESET and BOOT buttons and the ESP UART port on the PCB" src="https://github.com/user-attachments/assets/8f9452d1-6572-464b-9d67-636010623003" />
+<img width="740" alt="image" src="https://github.com/user-attachments/assets/3c297e65-4cca-4e3c-b5f1-83ddf778e8f6" />
 
 ## 3.2 Flashing the Firmware Core (firmware.bin)
 
