@@ -42,50 +42,41 @@ Each of the power modes described in previous sections requires a specific jumpe
 
 For power only with batteries, the following configuration is needed:
 
-* **PWR IN:** Indifferent
-* **3V3 CTRL:** ON Position
-* **VOUT:** The configuration of the VOUT jumpers is indifferent in this case, but the following configuration is recommended for the greatest energy efficiency:
-    * ON deactivated
-    * 4.1V deactivated
-    * 3.8V deactivated
+* **Charger:** deactivated
 * **MPPC:** The configuration of the MPPC jumpers is indifferent in this case, but the following configuration is recommended for the greatest energy efficiency:
     * 5V deactivated
     * 1.5V deactivated
-    * 0.5V deactivated
+    * 0.3V deactivated
+* **I SENSE:** ON Position
+* **PWR IN:** Indifferent
 
 #### External Power Only
 
 For exclusively external power, the following configuration is needed:
 
+* **Charger:** deactivated
+* **MPPC:**:
+    * 5V deactivated
+    * 1.5V deactivated
+    * 0.3V deactivated
+* **I SENSE:** ON Position
 * **PWR IN:**
     * For power via the USB port, it is necessary to remove all jumpers from the PWR IN jumper.
     * For power via the PIN port, it is necessary to connect pin 1 with pin 3 of the PWR IN jumper.
-* **3V3 CTRL:** ON Position
-* **VOUT:**
-    * ON deactivated
-    * 4.1V deactivated
-    * 3.8V deactivated
-* **MPPC:**
-    * 5V deactivated
-    * 1.5V deactivated
-    * 0.5V deactivated
 
 #### Batteries + External Power (Hybrid Mode)
 
 For power with batteries + external power, the following configuration is needed:
 
-* **PWR IN:**
-    * For external power via the USB port, it is necessary to unite pin 1 and pin 2 of the jumper PWR IN, which is the **USB position**.
-    * For external power via the PIN port, it is necessary to unite pin 2 and pin 3 of the jumper PWR IN, which is the **PIN position**.
-* **3V3 CTRL:** ON Position.
-* **VOUT:**
-    * ON: activated.
-    * 4.1V: activated.
-    * 3.8V: deactivated.
+* **Charger:** ON position
 * **MPPC:** It is necessary to select **only one** of the three available input voltages.
     * 5V: activated if the external power supply voltage is 5V, deactivated otherwise.
     * 1.5V: activated if the external power supply voltage is 1.5V, deactivated otherwise.
     * 0.5V: activated if the external power supply voltage is 0.5V, deactivated otherwise.
+* **I SENSE:** ON Position
+* **PWR IN:**
+    * For external power via the USB port, it is necessary to unite pin 1 and pin 2 of the jumper PWR IN, which is the **USB position**.
+    * For external power via the PIN port, it is necessary to unite pin 2 and pin 3 of the jumper PWR IN, which is the **PIN position**.
 
 #### Power Source Examples for MPPC Input
 
