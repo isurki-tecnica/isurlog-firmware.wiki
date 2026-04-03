@@ -25,14 +25,14 @@ These parameters affect the global behavior of the datalogger.
 
 | Sensor Name | Channel | Type (Hex) | Size (bytes) | Value Calculation |
 | :--- | :--- | :--- | :--- | :--- |
-| **Digital Input** | 0 | $0\times00$ | 6 bytes | Final Value = Integer |
-| **Analog Input** | 0-3 | $0\times02$ | 8 bytes | Final Value = Integer / 100.0 |
-| **Modbus Input** | 0-3 | $0\times04$ | 8 bytes | Final Value = Integer / 100.0 |
-| **PT100 Temperature** | 0 | $0\times66$ | 8 bytes | Final Value = Integer / 10.0 |
-| **Internal Temperature** | 0 | $0\times67$ | 8 bytes | Final Value = Integer / 10.0 |
-| **Internal Humidity** | 0 | $0\times68$ | 6 bytes | Final Value = Integer / 2.0 |
-| **Battery Voltage** | 0 | $0\times74$ | 8 bytes | Final Value = Integer (in mV) |
-| **Unix Timestamp** | 0 | $0\times75$ | 12 bytes | Final Value = Integer (seconds) |
+| **Digital Input** | 6 bytes |
+| **Analog Input** | 8 bytes |
+| **Modbus Input** | 8 bytes |
+| **PT100 Temperature** | 8 bytes |
+| **Internal Temperature** | 8 bytes |
+| **Internal Humidity** | 6 bytes |
+| **Battery Voltage** | 8 bytes |
+| **Unix Timestamp** | 12 bytes |
 
 * **Example:** If the datalogger is configured with 2 analog inputs (2*8 bytes), 2 modbus inputs (2*8 bytes), the battery voltage (1*8 bytes) and the always mandatory unix timestamp (1*12 bytes), the total payload size is 52 bytes. In this case the optimal payload size to configure would be 64 bytes.
 
