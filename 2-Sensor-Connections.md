@@ -42,7 +42,7 @@ The connection uses the following pins:
 * **Communication:** **A** and **B** pins.
 * **Power:** Sensor power can be connected to the **5V** pin or the **VDC** pin (for the 6 to 24V range). Sensor negative should connect to **GND**.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/bc4710a2-3eda-45a2-a879-afc8f00b5fb3" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/18d8bcf3-30ff-406b-ba45-18e7804ff477" />
 
 ## 2.4. PT100 Temperature Sensor Input
 
