@@ -81,6 +81,6 @@ The programming sequence involves connecting the **J-Link** programmer to your P
 
 The JTAG port on the ISURLOG PCB (which is the programming port for the nRF9160 modem) is located as shown below:
 
-<img width="500"  alt="Location of the JTAG programming port on the ISURLOG PCB for the nRF9160 modem" src="https://github.com/user-attachments/assets/f51cd9d9-9840-4f7f-8dd7-6c23a491c187" />
+<img width="502" alt="image" src="https://github.com/user-attachments/assets/12ba796c-9691-455b-8f95-383479577900" />
 
 
