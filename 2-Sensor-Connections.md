@@ -21,7 +21,7 @@ The ISURLOG features a dry contact digital input that can be used either as a st
 
 The connection is made using the following pins: **VIN** and **DINO**.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/f9f83053-95ca-49bb-8b1b-817f4d9b75b8" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/9d59d0a0-5cd7-4145-8c78-cf66b4fdff60" />
 
 
 ### Digital Status Indicator (LED DIN)
