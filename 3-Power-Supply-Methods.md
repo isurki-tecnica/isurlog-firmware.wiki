@@ -36,8 +36,7 @@ The last option for powering the **ISURLOG** is to combine the batteries with ex
 
 Each of the power modes described in previous sections requires a specific jumper configuration on the **ISURLOG** PCB. **It is completely necessary to configure these jumpers correctly to ensure a stable energy supply**. The jumpers are located on the underside of the PCB.
 
-<img width="600" alt="Configuration jumpers" src="https://github.com/user-attachments/assets/16bdc48a-c2fb-4e6c-8889-69c050efb9b0" />
-
+<img width="176" height="334" alt="image" src="https://github.com/user-attachments/assets/bd42596b-ba9b-461c-a42c-39a982ea9c4a" />
 
 #### Batteries Only
 
