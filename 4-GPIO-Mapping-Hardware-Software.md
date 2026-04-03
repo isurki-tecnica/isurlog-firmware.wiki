@@ -9,24 +9,24 @@ These GPIOs control the main power regulators and communication modules, allowin
 | Pin | Function | Description |
 | :--- | :--- | :--- |
 | **GPIO5** | Enable nRF9160 | Controls power to the NB-IoT communication module. Pull-down. |
-| **GPIO25** | Enable VDC | Activates the 6-24V step-up converter. This power supply is used to feed sensors connected to the VDC pressure terminal. Maximum 2A current. Pull-down. |
+| **GPIO18** | Enable VDC | Activates the 6-24V step-up converter. This power supply is used to feed sensors connected to the VDC pressure terminal. Maximum 2A current. Pull-down. |
 | **GPIO13** | Enable 5V | Activates the fixed 5V step-up converter. Maximum 150mA current. Pull-down. |
 
 ## 4.2 Analog and Digital Inputs
 
 | Pin | Function | Description |
 | :--- | :--- | :--- |
-| **GPIO36** | Digital Input 0 | Digital input 0, potential-free contact. |
-| **GPIO34** | Wake up from NB-IoT Module | Digital input used to wake up the ESP32 when the NB-IoT module is in eDRX mode and receives a data packet. |
-| **GPIO18** | Wake up to NB-IoT Module | Digital output used to wake up the NB-IoT module from the ESP32 when the NB-IoT module is in sleep mode. |
-| **GPIO35** | Wake up from Magnetic Switch | Digital input used to wake up the ESP32 when the low-power magnetic switch detects a magnetic field nearby. |
-| **GPIO39** | Battery Voltage | Lithium battery voltage. Multiply the analog input reading by 2.638 to obtain the actual battery voltage. |
+| **GPIO39** | Digital Input 0 | Digital input 0, potential-free contact. |
+| **GPIO35** | Wake up from NB-IoT Module | Digital input used to wake up the ESP32 when the NB-IoT module is in eDRX mode and receives a data packet. |
+| **GPIO26** | Wake up to NB-IoT Module | Digital output used to wake up the NB-IoT module from the ESP32 when the NB-IoT module is in sleep mode. |
+| **GPIO36** | Wake up from Magnetic Switch | Digital input used to wake up the ESP32 when the low-power magnetic switch detects a magnetic field nearby. |
+| **GPIO34** | Wake up from MCP23008 | Digital input used to wake up the ESP32 when the MCP23008 creates an interrupt event. |
 
 ## 4.3 Digital Output to Relay
 
 | Pin | Function | Description |
 | :--- | :--- | :--- |
-| **GPIO26** | Enable SD0 | Activates the **ISURLOG** solid-state relay. Maximum 2A commutation. |
+| **GPIO25** | Enable SD0 | Activates the **ISURLOG** solid-state relay. Maximum 2A commutation. |
 
 ## 4.4 Serial Communication Interfaces
 
@@ -52,9 +52,9 @@ These GPIOs control the main power regulators and communication modules, allowin
 | **GPIO19** | MISO | MISO Pin MAX31865 module. |
 | **GPIO27** | MOSI | MOSI Pin MAX31865 module. |
 | **GPIO12** | SCK | SCK Pin MAX31865 module. |
-| **GPIO18** | NSS | Chip select MAX31865 module. |
+| **GPIO15** | NSS | Chip select MAX31865 module. |
 
-### I2C Line (Shared between DS3231, ADS1115, and BME680)
+### I2C Line (Shared between RV-3028, ADS1115, MAX17048, LIS2DH12, 24LC1025, MCP23008 and SHT30)
 
 | Pin | Function | Description |
 | :--- | :--- | :--- |
