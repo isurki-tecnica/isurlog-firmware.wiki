@@ -32,7 +32,7 @@ It is **imperative** to connect an LTE antenna to avoid damaging the radio frequ
 
 * The connector for the LTE antenna provided on the ISURLOG is of the **U.FL type**.
 
-<img width="400" alt="IsurDASH Device Overview Screenshot" src="https://github.com/user-attachments/assets/66337521-efb6-4301-bfe9-7a2ea3b4adb5" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/21f6e3ae-a3b0-40dd-8281-ef232f5fe008" />
 
 ### SIM Management Flexibility
 
