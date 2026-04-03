@@ -12,17 +12,34 @@ These parameters affect the global behavior of the datalogger.
 * **Values:** Can be configured in predefined intervals of 5, 10, 15, 30, 60, 120, 360, 720, or 1440 minutes.
 * **Example:** A value of **60** will cause the device to take a data sample every hour.
 
-### Record Accumulator
-
-* **Description:** Controls how many reading cycles (records) the **ISURLOG** must store in its internal memory before performing a data transmission to the IsurDASH platform.
-* **Example:** If the Latency Time is **10 minutes** and the Accumulator is **6**, the **ISURLOG** will wake up every 10 minutes to read, but will only connect to the network and send the 6 accumulated records every **60 minutes**, thereby optimizing battery consumption.
-
 ### Logging Mode
 
 * **Description:** Determines the logic that the **ISURLOG** uses to decide when it must transmit the accumulated data. This parameter is fundamental for alarm management.
 * **Options:**
     * **Fixed:** In this mode, the **ISURLOG** transmits data only when the number of cycles defined in the **Record Accumulator** has been completed. Any alarms that may be generated will be saved in the record but will not force an immediate send.
     * **Conditional:** In this mode, the **ISURLOG** transmits if either of the following two conditions is met: 1) the cycle count of the **Record Accumulator** has been completed, OR 2) an alarm condition has been detected in any of the sensors. This mode ensures that critical events are notified instantly.
+
+### Payload size
+
+* **Description:** Defines the size of the data packet (payload) that the ISURLOG transmits. This value must be adjusted to ensure it is large enough to accommodate all currently activated sensors. Selecting a smaller payload size is more efficient as it allows the device to accumulate a higher number of records in its internal RAM before performing an upload to the cloud. The user can select between 32, 64, 128 and 256 bytes. To optimize the payload size, please refer to the following table:
+
+| Sensor Name | Channel | Type (Hex) | Size (bytes) | Value Calculation |
+| :--- | :--- | :--- | :--- | :--- |
+| **Digital Input** | 0 | $0\times00$ | 6 bytes | Final Value = Integer |
+| **Analog Input** | 0-3 | $0\times02$ | 8 bytes | Final Value = Integer / 100.0 |
+| **Modbus Input** | 0-3 | $0\times04$ | 8 bytes | Final Value = Integer / 100.0 |
+| **PT100 Temperature** | 0 | $0\times66$ | 8 bytes | Final Value = Integer / 10.0 |
+| **Internal Temperature** | 0 | $0\times67$ | 8 bytes | Final Value = Integer / 10.0 |
+| **Internal Humidity** | 0 | $0\times68$ | 6 bytes | Final Value = Integer / 2.0 |
+| **Battery Voltage** | 0 | $0\times74$ | 8 bytes | Final Value = Integer (in mV) |
+| **Unix Timestamp** | 0 | $0\times75$ | 12 bytes | Final Value = Integer (seconds) |
+
+* **Example:** If the datalogger is configured with 2 analog inputs (2*8 bytes), 2 modbus inputs (2*8 bytes), the battery voltage (1*8 bytes) and the always mandatory unix timestamp (1*12 bytes), the total payload size is 52 bytes. In this case the optimal payload size to configure would be 64 bytes.
+
+### Record Accumulator
+
+* **Description:** Controls how many reading cycles (records) the **ISURLOG** must store in its internal memory before performing a data transmission to the IsurDASH platform.
+* **Example:** If the Latency Time is **10 minutes** and the Accumulator is **6**, the **ISURLOG** will wake up every 10 minutes to read, but will only connect to the network and send the 6 accumulated records every **60 minutes**, thereby optimizing battery consumption.
 
 ### Latitude and Longitude
 
