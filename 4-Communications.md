@@ -14,7 +14,7 @@ It is **imperative** that the antenna is always connected before powering on the
 * It must have an **impedance of 50 Ohms** and a low VSWR to ensure maximum efficiency.
 * The ISURLOG board is equipped with a **U.FL type antenna connector**.
 
-<img width="400" alt="IsurDASH Device Overview Screenshot" src="https://github.com/user-attachments/assets/f00103df-9506-461d-a01a-0500b70f590d" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/40f1f71f-3faa-48f7-8a9a-8af91273dc2b" />
 
 ## 4.2. NB-IoT (Narrowband IoT)
 
