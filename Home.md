@@ -20,7 +20,6 @@ This datalogger runs on an **optimized MicroPython firmware** for low power cons
 
 ## 🔗 Quick Resources
 
-* **Download Full User Manual (PDF):** [https://raw.githubusercontent.com/Tu-Usuario/isurlog-firmware/main/manuals/20251117AML_Manual_Isurlog_vEndUser_v2.pdf](https://raw.githubusercontent.com/Tu-Usuario/isurlog-firmware/main/manuals/20251117AML_Manual_Isurlog_vEndUser_v2.pdf)
 * **IsurDASH Cloud Platform Login:** [https://isurdash.isurki.com/login](https://isurdash.isurki.com/login)
 * **3D Printed Accessories (Mounts, Enclosures, etc.):** [Printables @isurki_3854777](https://www.printables.com/@isurki_3854777/models)
 * **Technical Support:** For unlimited support inquiries, please contact: (+34) 943-635437 or email tecnica@isurki.com.
