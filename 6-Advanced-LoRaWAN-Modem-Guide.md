@@ -2,49 +2,50 @@
 
 This guide is intended for developers who need to modify, compile, or flash custom applications onto the **RAK3172** modem used by the ISURLOG, replacing the default AT command application.
 
-## 5.1 Firmware Architecture Distinction
+## 6.1 Firmware Architecture (RUI3 Framework)
 
-When developing for the RAK3172, it is crucial to distinguish between two distinct layers of software:
+When developing for the RAK3172, the software environment relies on the **RUI3 (RAKwireless Unified Interface V3)** platform. It is important to understand how the module can be utilized:
 
-1.  **Modem Firmware (Low-Level Radio Stack):** This is the internal firmware that controls the radio protocols (LTE-M/NB-IoT), security, and signal processing. **It is usually not necessary to update this firmware**, as the factory version is typically stable.
-    * **Download Location:** The modem firmware can be obtained directly from Nordic Semiconductor by downloading the ZIP package for the desired version: [https://www.nordicsemi.com/Products/nRF9160/Download?lang=en#infotabs](https://www.nordicsemi.com/Products/nRF9160/Download?lang=en#infotabs).
-
-2.  **Application Firmware (Program):** This is the code that runs *on top* of the modem firmware, such as the **serial_lte_modem** (the AT command interpreter) or any other custom application. This is the layer that developers typically modify and flash.
+1. **Default AT Command Firmware:** The module comes pre-flashed with the standard RUI3 AT command firmware. In this ecosystem, the RAK3172 acts as a standard communication peripheral controlled completely by the ESP32 via serial interface queries. 
+2. **Custom Application Firmware (Arduino API):** RUI3 allows developers to compile and run standalone custom C++/Arduino applications directly inside the RAK3172’s internal STM32WLE55 microcontroller. This layer can bypass the external controller for specific tasks or fully customize how the radio stack behaves.
 
 ---
 
-## 5.2 Prerequisites and SDK Installation
+## 6.2 Prerequisites and SDK Installation
 
-To compile Application Firmware for the nRF9160, you must install the Nordic Semiconductor toolchain, which is managed through nRF Connect for Desktop.
+To develop, modify, or compile custom application firmware for the RAK3172 using the RUI3 framework, you must configure a compatible development environment.
 
-### Installation Procedure
+### Supported IDEs
+The RAK3172 RUI3 core natively supports development via the **Arduino IDE** or Visual Studio Code (with PlatformIO extension).
+* **Setup and Installation:** To install the necessary RAKwireless Board Support Package (BSP) in your development environment, follow the official instructions: [https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/supported-ide](https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/supported-ide)
 
-1.  Install **nRF Connect for Desktop**.
-2.  Launch nRF Connect for Desktop and install the **Toolchain Manager** application.
-3.  Open the Toolchain Manager and install **nRF Connect SDK v.2.6.2**. We recommend this version for optimal compatibility with the ISURLOG base firmware.
+### RUI3 Arduino API Reference
+When compiling custom firmware to run natively on the module, developers can leverage the unified Arduino API provided by RAKwireless to manage LoRaWAN parameters, internal hardware, and peripherals: [https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/arduino-api](https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/arduino-api)
 
 ### Required Flashing Hardware
 
-To physically load new firmware onto the nRF9160 modem, specialized hardware is required:
+To physically load new firmware onto the RAK3172 modem, specialized hardware is required:
 
-* **Programmer:** A **Segger J-Link** programmer.
-* **Connection:** A **Tag-Connect** (or equivalent) connector compatible with the programming port of the Actinius-SoM.
+* **Programmer:** A **UART TTL to USB** programmer.
 
 ---
-## 5.3 UART Communication and AT Commands
+## 6.3 UART Communication and AT Commands
 
-The ISURLOG uses the nRF9160 modem to establish NB-IoT communication via a UART port and **AT commands**. The default UART port configuration is:
+The ISURLOG uses the RAK3172 module to establish LoRaWAN communication via a hardware UART port (`UART1`) using **AT commands**. The default serial configuration between the ESP32 and the RAK3172 is:
 
 * **TX:** GPIO2
 * **RX:** GPIO4
 * **Baudrate:** 115200 8N1
 
-> **Reference:** The complete and official AT command reference for the nRF9160 modem can be found in the Nordic Semiconductor documentation: [https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/applications/serial_lte_modem/README.html](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/applications/serial_lte_modem/README.html)
+> **Reference:** The complete and official RUI3 AT Command Manual for managing network joining (OTAA/ABP), keys (DevEUI, AppEUI, AppKey), and data transmission configurations can be found here: [https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/at-command-manual/](https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/at-command-manual/)
 
 ---
-## 5.4 Advanced Energy Management: ESP32 - nRF9160 Pins
+## 6.4 Advanced Energy Management:
 
-In addition to data communication via the UART port, the ESP32 and the nRF9160 modem are connected through two dedicated GPIO lines. These connections enable dynamic and efficient management of both processors' low-power modes, optimizing the autonomy of the **ISURLOG**.
+The RAK3172 is highly optimized for ultra-low power consumption. When the system is in an idle state between datalogging intervals, the ESP32 can transition the LoRaWAN module into its lowest consumption state via software commands:
+
+* **Sleep Command:** Sending the `AT+SLEEP` command puts the module into low-power sleep mode (dropping current consumption down to microamps).
+* **Wake-Up Routine:** The RAK3172 can be automatically awakened from sleep mode by detecting falling edges/activity on the UART RX line. Sending a dummy character sequence from the ESP32's TX line wakes up the module, making it instantly ready to receive subsequent operational AT commands.
 
 The connection between the modules is as follows:
 
