@@ -4,7 +4,7 @@ This guide covers the two distinct steps required for setting up the ISURLOG dev
 
 ## 3.1 Required External Hardware
 
-The ISURLOG board does **not** include an integrated USB-to-UART converter. Developers must use an **external UART TTL to USB converter** (like the following) to communicate with and flash the ESP32.
+The ISURLOG board does **not** include an integrated USB-to-UART converter. Developers must use an **external UART TTL to USB converter** to communicate with and flash the ESP32.
 
 ### Key PCB Components
 
