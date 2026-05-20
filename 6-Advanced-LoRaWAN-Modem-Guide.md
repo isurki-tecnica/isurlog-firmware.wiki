@@ -68,6 +68,8 @@ The ISURLOG board does not include an integrated USB-to-UART converter for the R
 * **Converter:** An external **UART TTL to USB converter**.
 * **Connection:** Jumper wires or a dedicated programming header compatible with the board's design.
 
+> **Important (Bootloader Mode):** Before compiling and uploading a new sketch or firmware from the Arduino IDE, you must put the RAK3172 into bootloader mode by sending the command `AT+BOOT` over the serial interface.
+
 ### Physical Connection
 
 To physically flash new firmware, update the RUI3 core, or upload an Arduino sketch onto the RAK3172, you must route the programming serial interface lines of the module to your PC using the external UART TTL to USB converter.
