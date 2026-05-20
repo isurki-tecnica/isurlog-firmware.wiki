@@ -76,5 +76,5 @@ The connection workflow requires matching the converter's **TX**, **RX** and **G
 
 The programming port/pins for the RAK3172 module on the ISURLOG PCB are located as shown below:
 
-<img width="1088" alt="image" src="https://github.com/user-attachments/assets/ee3b36c9-fa5a-4a82-83ab-17d9dc97eef6" />
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/ee3b36c9-fa5a-4a82-83ab-17d9dc97eef6" />
 
