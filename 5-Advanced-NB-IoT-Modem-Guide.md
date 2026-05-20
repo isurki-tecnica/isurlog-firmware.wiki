@@ -6,7 +6,7 @@ This guide is intended for developers who need to modify, compile, or flash cust
 
 When developing for the nRF9160, it is crucial to distinguish between two distinct layers of software:
 
-1.  **Modem Firmware (Low-Level Radio Stack):** This is the internal firmware that controls the radio protocols (LTE-M/NB-IoT), security, and signal processing. **It is usually not necessary to update this firmware**, as the factory version is typically stable.
+1.  **Modem Firmware (Low-Level Radio Stack):** This is the internal firmware that controls the radio protocols (LTE-M/NB-IoT), security, and signal processing. The firmware can be updated using the **Programmer** app inside **nRF Connect for Desktop**. **It is usually not necessary to update this firmware**, as the factory version is typically stable.
     * **Download Location:** The modem firmware can be obtained directly from Nordic Semiconductor by downloading the ZIP package for the desired version: [https://www.nordicsemi.com/Products/nRF9160/Download?lang=en#infotabs](https://www.nordicsemi.com/Products/nRF9160/Download?lang=en#infotabs).
 
 2.  **Application Firmware (Program):** This is the code that runs *on top* of the modem firmware, such as the **serial_lte_modem** (the AT command interpreter) or any other custom application. This is the layer that developers typically modify and flash.
