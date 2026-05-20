@@ -21,8 +21,8 @@
 * [2. Architecture Overview](2-Architecture-Overview) 
 * [3. Flashing and Application Upload](3-Flashing-and-Application-Upload) 
 * [4. GPIO Mapping (Hardware-Software)](4-GPIO-Mapping-Hardware-Software) 
-* [5. Advanced NB-IoT Modem Guide](5-Advanced-NB-IoT-Modem-Guide) 🚧
-* [6. Advanced LoRaWAN Modem Guide](6-Advanced-LoRaWAN-Modem-Guide) 🚧
+* [5. Advanced NB-IoT Modem Guide](5-Advanced-NB-IoT-Modem-Guide)
+* [6. Advanced LoRaWAN Modem Guide](6-Advanced-LoRaWAN-Modem-Guide)
 * [7. Contribution Guide](7-Contribution-Guide) 
 
 ## ☁️ MODULE C: DATA INTEGRATION & APIs
