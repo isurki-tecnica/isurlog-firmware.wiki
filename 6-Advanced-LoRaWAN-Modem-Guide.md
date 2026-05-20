@@ -47,41 +47,34 @@ The RAK3172 is highly optimized for ultra-low power consumption. When the system
 * **Sleep Command:** Sending the `AT+SLEEP` command puts the module into low-power sleep mode (dropping current consumption down to microamps).
 * **Wake-Up Routine:** The RAK3172 can be automatically awakened from sleep mode by detecting falling edges/activity on the UART RX line. Sending a dummy character sequence from the ESP32's TX line wakes up the module, making it instantly ready to receive subsequent operational AT commands.
 
+In addition to data communication via the UART port, the ESP32 and the RAK3172 module are connected through a dedicated GPIO line. This connection enables dynamic and efficient management of the host processor's low-power modes, optimizing the autonomy of the **ISURLOG**.
+
 The connection between the modules is as follows:
 
-| Name | Pin ESP32 | Pin nRF9160 | Description |
+| Name | Pin ESP32 | Pin RAK3172 | Description |
 | :--- | :--- | :--- | :--- |
-| **ESP_WAKE_UP** | GPIO35 (Input) | GPIO30 (Output) | Digital input used to wake up the ESP32 when the NB-IoT module is in eDRX mode and receives a data packet. |
-| **NRF_WAKE_UP** | GPIO26 (Output) | GPIO31 (Input) | Digital output used to wake up the NB-IoT module from the ESP32 when the NB-IoT module is in sleep mode. |
+| **ESP_WAKE_UP** | GPIO35 (Input) | PA8 (Output) | Digital input used to wake up the ESP32 when the LoRaWAN module receives a downlink packet from the gateway/server. |
 
-This functionality is particularly useful when the nRF9160 modem operates in **eDRX (Extended Discontinuous Reception)** mode. The `ESP_WAKE_UP` signal enables the nRF9160 modem to activate the ESP32. Once awake, the ESP32 can communicate with the nRF9160 via UART to process the received data. This "wake-on-demand" capability significantly reduces the latency for receiving commands or configurations from the server.
+This functionality is particularly useful when the RAK3172 module operates in **LoRaWAN Class B** (synchronized beacons) or **Class C** (continuous listening) modes. The `ESP_WAKE_UP` signal enables the RAK3172 to immediately activate the ESP32 whenever an asynchronous **downlink data packet** is received from the network. Once awake, the ESP32 can communicate with the RAK3172 via UART to process the incoming data or commands. 
+
+This "wake-on-demand" capability allows the ESP32 to remain in deep sleep indefinitely, significantly reducing the system's power consumption while maintaining near-zero latency for remote server configurations or downlinks.
 
 ---
-## 5.5 SIM Selection and GPIO Control
+## 6.5 Flashing Hardware Requirements and Connection
 
-The nRF9160 modem selects between the **eSIM** and the **Nano-SIM** based on the state of **GPIO12**. The ESP32 can control the state of GPIO12 via AT commands.
+The ISURLOG board does not include an integrated USB-to-UART converter for the RAK3172 to maintain a minimalist, cost-effective, and low-power hardware profile. 
 
-**1. Configure GPIO12 as Output:**
-
-`AT#XGPIOCFG=1,12`
-
-**2. Set GPIO12 High/Low (Select SIM):**
-
-`AT#XGPIO=0,12,val` (where `val` is the desired value, 0 for low and 1 for high).
-
-## 5.6 Flashing Hardware Requirements and Connection
-
-To physically load new firmware onto the nRF9160 modem, specialized hardware is required:
-
-* **Programmer:** A **Segger J-Link** programmer.
-* **Connection Method:** A **Tag-Connect** cable or equivalent connector compatible with the nRF9160's JTAG port.
+### Required Flashing Hardware
+* **Converter:** An external **UART TTL to USB converter**.
+* **Connection:** Jumper wires or a dedicated programming header compatible with the board's design.
 
 ### Physical Connection
 
-The programming sequence involves connecting the **J-Link** programmer to your PC via USB. You then connect the programmer to the **JTAG port** on the ISURLOG PCB using the Tag-Connect cable.
+To physically flash new firmware, update the RUI3 core, or upload an Arduino sketch onto the RAK3172, you must route the programming serial interface lines of the module to your PC using the external UART TTL to USB converter.
 
-The JTAG port on the ISURLOG PCB (which is the programming port for the nRF9160 modem) is located as shown below:
+The connection workflow requires matching the converter's **TX**, **RX** and **GND** to the corresponding programming pins of the RAK3172 on the PCB.
 
-<img width="502" alt="image" src="https://github.com/user-attachments/assets/12ba796c-9691-455b-8f95-383479577900" />
+The programming port/pins for the RAK3172 module on the ISURLOG PCB are located as shown below:
 
+<img width="1088" height="846" alt="image" src="https://github.com/user-attachments/assets/ee3b36c9-fa5a-4a82-83ab-17d9dc97eef6" />
 
