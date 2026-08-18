@@ -19,6 +19,7 @@
 
 * [1. Build Environment Setup](1-Build-Environment-Setup) 
 * [2. Architecture Overview](2-Architecture-Overview) 
+  * [2.1 Module & Library Reference](2.1-Module-and-Library-Reference)
 * [3. Flashing and Application Upload](3-Flashing-and-Application-Upload) 
 * [4. GPIO Mapping (Hardware-Software)](4-GPIO-Mapping-Hardware-Software) 
 * [5. Advanced NB-IoT Modem Guide](5-Advanced-NB-IoT-Modem-Guide)

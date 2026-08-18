@@ -44,3 +44,7 @@ The easiest way to configure the datalogger is by setting the parameters in `dyn
 ### Code Modification
 
 For fully customized or highly specific operational logic that cannot be handled solely with JSON configuration, users always have the option to directly modify the `main.py` file or include their modules in the `/modules` folder. As the code is open source, users have total freedom to adapt the code to the exact requirements of each application.
+
+## 2.3 Looking for a specific module?
+
+For a per-file breakdown of every module in `/modules` and driver in `/lib` — purpose, public API, dependencies, and which config keys each one reads — see **[2.1 Module & Library Reference](2.1-Module-and-Library-Reference)**.
