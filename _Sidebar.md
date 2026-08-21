@@ -11,6 +11,14 @@
 * [5. Installation and Commissioning](5-Installation-and-Commissioning)
 * [6. Datalogger Operation](6-Datalogger-Operation)
 * [7. IsurDASH Platform](7-IsurDASH-Platform)
+  * [7.1. Access and Login](7.1-First-Steps-Access-and-Login)
+  * [7.2. Dashboard](7.2-Main-Control-Panel-Dashboard)
+  * [7.3. Devices](7.3-Devices)
+  * [7.4. Alarms](7.4-Alarms)
+  * [7.5. Users](7.5-Users)
+  * [7.6. Profiles](7.6-Profiles)
+  * [7.7. Tags](7.7-Tags)
+  * [7.8. Device Maintenance](7.8-Device-Maintenance)
 * [8. Reference Configuration Parameters](8-Reference-Configuration-Parameters) 
 
 

@@ -8,16 +8,16 @@ The ISURLOG features an integrated battery charger and power management circuitr
 
 > **Installation Note:** For the step-by-step procedure on how to install and remove the batteries, please refer to the **5. Installation and Commissioning** section.
 
-### Option 1: Internal Batteries Only
+### 3.1.1. Internal Batteries Only
 
 The device has five battery holders on its upper part to accommodate a maximum of five **INR18650** batteries, with a total capacity of **17000 mAh**. It is not necessary to use all five batteries, and you may install one or all.
 
 * **Polarity Warning:** The batteries must be placed respecting the polarities indicated on the PCB. **Failure to respect the polarity could irreparably damage the PCB**.
 * **Safety Requirement:** It is important that all batteries connected to an ISURLOG have the same level of charge (same voltage).
 
-<img width="880" alt="image" src="https://github.com/user-attachments/assets/f49275ad-e760-4131-a10b-479e7d8dd19f" />
+<img width="880" alt="image" src="images/3-battery-holders.jpg" />
 
-### Option 2: External Power Only
+### 3.1.2. External Power Only
 
 The device can be powered externally without batteries. The power source must provide a voltage between **4V and 5V**.
 
@@ -26,17 +26,23 @@ The device can be powered externally without batteries. The power source must pr
     2.  **Pressure Terminals (PIN 5V MAX):** The last two pressure terminals on the lower right.
 * **Caution:** **Do not use the USB-C port and the pressure terminals simultaneously as power sources**.
 
-<img width="883" height="789" alt="image" src="https://github.com/user-attachments/assets/db4e7993-f1ae-4bf9-9878-b7042958b229" />
+<img width="883" height="789" alt="image" src="images/3-external-power-connections.jpg" />
 
-### Option 3: Batteries + External Power (Hybrid Mode)
+### 3.1.3. Batteries + External Power (Hybrid Mode)
 
 The last option for powering the **ISURLOG** is to combine the batteries with external power. In this mode, the PCB uses external power while available, and switches to battery power when external power is interrupted. This mode is useful for running with batteries and a solar panel, or to continue functioning during external power outages. The batteries are kept charged by the integrated battery charger on the PCB. This charger charges the batteries at a maximum current of **400mA**.
 
-### 3.3. Jumper Configuration for Power Modes
+### 3.1.4. Non-Rechargeable Batteries (Li-SOCl2)
+
+> **Hardware Note:** This option is only available on **ISURLOG v3.3 and later** PCB revisions.
+
+Starting with hardware revision v3.3, the ISURLOG adds a dedicated **PH-2A connector**, marked **Li-SOCl2** on the PCB, to power the device from non-rechargeable lithium thionyl chloride (Li-SOCl2) batteries. This is a good fit for long-duration, low-maintenance deployments where periodic recharging isn't practical.
+
+## 3.2. Jumper Configuration for Power Modes
 
 Each of the power modes described in previous sections requires a specific jumper configuration on the **ISURLOG** PCB. **It is completely necessary to configure these jumpers correctly to ensure a stable energy supply**. The jumpers are located on the underside of the PCB.
 
-<img width="176" height="334" alt="image" src="https://github.com/user-attachments/assets/bd42596b-ba9b-461c-a42c-39a982ea9c4a" />
+<img width="176" height="334" alt="image" src="images/3-power-jumpers-location.png" />
 
 #### Batteries Only
 
@@ -72,11 +78,27 @@ For power with batteries + external power, the following configuration is needed
 * **MPPC:** It is necessary to select **only one** of the three available input voltages.
     * 5V: activated if the external power supply voltage is 5V, deactivated otherwise.
     * 1.5V: activated if the external power supply voltage is 1.5V, deactivated otherwise.
-    * 0.3V: activated if the external power supply voltage is 0.5V, deactivated otherwise.
+    * 0.3V: activated if the external power supply voltage is 0.3V, deactivated otherwise.
 * **I SENSE:** ON Position
 * **PWR IN:**
     * For external power via the USB port, it is necessary to unite pin 1 and pin 2 of the jumper PWR IN, which is the **USB position**.
     * For external power via the PIN port, it is necessary to unite pin 2 and pin 3 of the jumper PWR IN, which is the **PIN position**.
+
+#### Non-Rechargeable Batteries (Li-SOCl2)
+
+> **Hardware Note:** The **BYPASS** jumper is only present on **ISURLOG v3.3 and later** PCB revisions.
+
+For power exclusively from non-rechargeable Li-SOCl2 batteries via the PH-2A connector, the following configuration is needed:
+
+* **Charger:** deactivated
+* **MPPC:**
+    * 5V deactivated
+    * 1.5V deactivated
+    * 0.3V deactivated
+* **I SENSE:** ON Position
+* **BYPASS:** activated
+
+> **Important:** The Charger and all three MPPC inputs must remain **deactivated** whenever Li-SOCl2 batteries are used — these non-rechargeable cells must never be connected to the charging circuit.
 
 #### Power Source Examples for MPPC Input
 

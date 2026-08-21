@@ -49,8 +49,8 @@ These GPIOs control the main power regulators and communication modules, allowin
 
 | Pin | Function | Description |
 | :--- | :--- | :--- |
-| **GPIO19** | MISO | MISO Pin MAX31865 module. |
-| **GPIO27** | MOSI | MOSI Pin MAX31865 module. |
+| **GPIO19** | MOSI | MOSI Pin MAX31865 module. |
+| **GPIO27** | MISO | MISO Pin MAX31865 module. |
 | **GPIO12** | SCK | SCK Pin MAX31865 module. |
 | **GPIO15** | NSS | Chip select MAX31865 module. |
 
@@ -60,3 +60,19 @@ These GPIOs control the main power regulators and communication modules, allowin
 | :--- | :--- | :--- |
 | **GPIO21** | I2C SDA | I2C SDA Pin. |
 | **GPIO22** | I2C SCL | I2C SCL Pin. |
+
+## 4.5 MCP23008 I/O Expander Pinout
+
+The MCP23008 (reached over the shared I2C bus above) adds 8 extra GPIO pins (GP0-GP7), wired as follows:
+
+| MCP Pin | Function | Description |
+| :--- | :--- | :--- |
+| **INT** | Interrupt output | Goes to ESP32 **GPIO34** — see **4.2 Analog and Digital Inputs** ("Wake up from MCP23008"). |
+| **GP0** | RV3028 Interrupt | Connected to the RV3028 RTC's interrupt output. |
+| **GP1** | SSR 1 Enable | Enables the first relay of the dual solid-state relay (GAQW212GEH). |
+| **GP2** | SSR 2 Enable | Enables the second relay of the dual solid-state relay (GAQW212GEH). |
+| **GP3** | AUX-IO — Pin 6 | Routed directly to the ISURLOG's AUX-IO connector, Pin 6. |
+| **GP4** | AUX-IO — Pin 7 | Routed directly to the ISURLOG's AUX-IO connector, Pin 7. |
+| **GP5** | AUX-IO — Pin 8 | Routed directly to the ISURLOG's AUX-IO connector, Pin 8. |
+| **GP6** | LIS2DH12 INT1 | Connected to the accelerometer's INT1 interrupt output. |
+| **GP7** | LIS2DH12 INT2 | Connected to the accelerometer's INT2 interrupt output. |

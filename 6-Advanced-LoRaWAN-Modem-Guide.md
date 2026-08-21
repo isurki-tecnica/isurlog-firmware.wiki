@@ -22,11 +22,7 @@ The RAK3172 RUI3 core natively supports development via the **Arduino IDE** or V
 ### RUI3 Arduino API Reference
 When compiling custom firmware to run natively on the module, developers can leverage the unified Arduino API provided by RAKwireless to manage LoRaWAN parameters, internal hardware, and peripherals: [https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/arduino-api](https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/arduino-api)
 
-### Required Flashing Hardware
-
-To physically load new firmware onto the RAK3172 modem, specialized hardware is required:
-
-* **Programmer:** A **UART TTL to USB** programmer.
+> For the physical hardware needed to flash the modem, see **6.5 Flashing Hardware Requirements and Connection** below.
 
 ---
 ## 6.3 UART Communication and AT Commands
@@ -38,6 +34,8 @@ The ISURLOG uses the RAK3172 module to establish LoRaWAN communication via a har
 * **Baudrate:** 115200 8N1
 
 > **Reference:** The complete and official RUI3 AT Command Manual for managing network joining (OTAA/ABP), keys (DevEUI, AppEUI, AppKey), and data transmission configurations can be found here: [https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/at-command-manual/](https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/at-command-manual/)
+>
+> If you're building a **replacement** application firmware for the modem, it must keep supporting the same AT command surface the ISURLOG's own driver (`modules/lorawan.py`) actually depends on — see the verified command list in **[2.1 Module & Library Reference](2.1-Module-and-Library-Reference)** as a compatibility checklist.
 
 ---
 ## 6.4 Advanced Energy Management:
@@ -78,5 +76,31 @@ The connection workflow requires matching the converter's **TX**, **RX** and **G
 
 The programming port/pins for the RAK3172 module on the ISURLOG PCB are located as shown below:
 
-<img width="750" alt="image" src="https://github.com/user-attachments/assets/ee3b36c9-fa5a-4a82-83ab-17d9dc97eef6" />
+<img width="750" alt="ISURLOG PCB layout with the RAK3172 programming port highlighted" src="images/6-rak3172-programming-port.jpg" />
+
+## 6.6 Updating Modem Firmware from Official Binaries
+
+Unlike the scenarios above (which assume you're compiling your own application firmware from source), you don't need the Arduino IDE or the RUI3 BSP at all if you just want to update the modem to an **official ISURKI-provided build** — it's an already-compiled binary.
+
+### Where to Get the Binary
+
+Each [ISURLOG firmware release](https://github.com/isurki-tecnica/isurlog-firmware/releases) includes a `rak3172_bins.zip` asset (alongside the ESP32 and nRF9151 binaries) containing a single file:
+
+* **`System_Custom_ATCMD.ino.bin`**
+
+> **Coming soon:** support for updating the RAK3172 directly from IsurDASH, the same way the [7.8 Device Maintenance](7.8-Device-Maintenance) flow already updates the **ESP32**. Until then, the recommended tool is the one below.
+
+### Update Tool
+
+The current recommended way to update the RAK3172's firmware is the web-based tool at **[firmwareupgrade.fencyboy.com](https://firmwareupgrade.fencyboy.com/)**.
+
+### Update Procedure
+
+1.  Connect the UART-to-USB converter to the ISURLOG's "**RAK**" port.
+2.  Power on the ISURLOG in **BOOT** mode.
+3.  Select the serial port in the tool and connect.
+4.  Send the `AT+BOOT` command and confirm the module responds correctly.
+5.  Select the **`System_Custom_ATCMD.ino.bin`** file and click **"Upload firmware"**.
+
+<img width="1000" alt="Updating the RAK3172 modem firmware via firmwareupgrade.fencyboy.com" src="images/6-modem-firmware-update.gif" />
 

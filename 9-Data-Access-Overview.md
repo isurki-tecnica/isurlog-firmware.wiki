@@ -1,4 +1,4 @@
-# 9. Data Access Overview (API Integration)
+# 9. Data Access Overview
 
 This document provides comprehensive technical guidance for developers and system integrators who wish to integrate data from Isurlog devices into third-party platforms, such as SCADA, Business Intelligence (BI) tools, or custom applications. The Isurlog platform is designed to be open and flexible, allowing data to be accessed in a manner that best suits the client's needs.
 

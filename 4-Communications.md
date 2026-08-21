@@ -6,6 +6,8 @@ The ISURLOG includes integrated Wi-Fi and Bluetooth capabilities. Additionally, 
 
 The ISURLOG utilizes LoRaWAN technology (derived from LoRa, Long Range modulation) for long-range wireless data transmission. It operates in the license-free 868 MHz frequency band, which is standard for Europe.
 
+> **Note:** 868 MHz is the only factory configuration available. If you require a different regional frequency, please contact ISURKI directly.
+
 ### Connection Requirements and Safety
 
 It is **imperative** that the antenna is always connected before powering on the device to avoid permanent damage to the radio frequency circuit.
@@ -14,7 +16,7 @@ It is **imperative** that the antenna is always connected before powering on the
 * It must have an **impedance of 50 Ohms** and a low VSWR to ensure maximum efficiency.
 * The ISURLOG board is equipped with a **U.FL type antenna connector**.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/40f1f71f-3faa-48f7-8a9a-8af91273dc2b" />
+<img width="400" alt="image" src="images/4-lorawan-antenna-connector.jpg" />
 
 ## 4.2. NB-IoT (Narrowband IoT)
 
@@ -31,8 +33,9 @@ Thanks to the combination of NB-IoT and the eDRX (extended Discontinuous Recepti
 It is **imperative** to connect an LTE antenna to avoid damaging the radio frequency circuit.
 
 * The connector for the LTE antenna provided on the ISURLOG is of the **U.FL type**.
+* Thanks to its advanced RF front-end architecture, this same connector and antenna also serve **GPS** reception — a single antenna is enough for both, no separate GPS antenna or connector is needed.
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/21f6e3ae-a3b0-40dd-8281-ef232f5fe008" />
+<img width="600" alt="image" src="images/4-nbiot-antenna-connector.png" />
 
 ### SIM Management Flexibility
 
@@ -40,3 +43,12 @@ The ISURLOG offers two flexible options for managing the NB-IoT subscription:
 
 * **Integrated eSIM:** The device features an embedded SIM (eSIM) soldered onto the board. This eSIM can be used with a data plan provided by ISURKI (consult terms and conditions).
 * **External Nano-SIM:** Users have the option to utilize their own physical Nano-SIM card by inserting it into the corresponding slot on the ISURLOG. This SIM must have an NB-IoT compatible data plan contracted with the user's preferred operator.
+
+## 4.3. Wi-Fi & BLE
+
+Unlike LoRaWAN and NB-IoT, which are external radio modules and mutually exclusive with each other, **Wi-Fi and Bluetooth Low Energy (BLE) are built into the ESP32 chip itself** — they are present on **every** ISURLOG regardless of which external communication module (if any) is fitted.
+
+* **Wi-Fi:** 802.11 b/g/n, 2.4 GHz. Can be used as an alternative way to upload data to the platform.
+* **Bluetooth:** v4.2 (BR/EDR + BLE). Used for the local, real-time connection described in **[2.8 Internal Sensors and Diagnostics](2-Sensor-Connections#28-internal-sensors-and-diagnostics)** (device configuration and live sensor viewing over Bluetooth) — available regardless of which external communication module is installed.
+
+Both radios use the **antenna integrated directly on the PCB** — no external antenna or connector is required for Wi-Fi or Bluetooth.

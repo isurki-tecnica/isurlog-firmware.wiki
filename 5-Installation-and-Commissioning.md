@@ -42,30 +42,19 @@ For safety and to prevent damage to the batteries or the datalogger, follow thes
 
 1.  **Power Off:** Turn off the ISURLOG using the **ON/OFF** switch. Disconnect any external power source (USB-C or PIN terminals) before switching off.
 2.  **Lift Negative Pole:** Gently lift the battery's negative pole first.
-<img width="440" alt="image" src="https://github.com/user-attachments/assets/2610ac5e-8535-4185-9532-9d9697e4459e" />
-
 3.  **Slide:** Slide the battery towards the negative pole.
-<img width="440" alt="image" src="https://github.com/user-attachments/assets/28688120-e675-4d9e-ba3d-2b6978ea09c2" />
-
 4.  **Remove:** The battery can now be removed.
-<img width="440" alt="image" src="https://github.com/user-attachments/assets/6c898a22-67ed-4f9e-8fb6-ff7e5d1d9465" />
-
 
 ### Insertion Process
 
 1.  **Power Off:** Ensure the ISURLOG is off and any external power is disconnected.
 2.  **Insert Positive Pole:** Insert the battery's positive pole first.
-<img width="440"  alt="image" src="https://github.com/user-attachments/assets/ca774ec3-08e6-4bb4-8178-3d081a5c19b9" />
-
 3.  **Push:** Push the battery towards the positive pole.
-<img width="440" alt="image" src="https://github.com/user-attachments/assets/9f692a05-3f89-48c1-812d-9f60e4380eb7" />
-
 4.  **Insert Negative Pole:** Finally, insert the negative pole.
-<img width="440" alt="image" src="https://github.com/user-attachments/assets/b44541a6-4b97-4878-bc71-859bb95d07d3" />
 
 ## 5.4. Power-Up Sequence
 
-Once the power system (batteries or external source) is correctly configured (refer to **3. Power Supply and Mounting**) and external sensors are connected, the device is ready for initial activation.
+Once the power system (batteries or external source) is correctly configured (refer to **[3. Power Supply Methods](3-Power-Supply-Methods)**) and external sensors are connected, the device is ready for initial activation.
 
 ### Step 1: Verify Antenna Connection
 
@@ -75,7 +64,7 @@ Before switching on, it is crucial to verify that the communication antenna (LoR
 
 Locate the **ON/OFF** switch on the PCB.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/373aa077-410e-4022-9c54-e6557895c58e" />
+<img width="400" alt="image" src="images/5-onoff-switch-location.png" />
 
 ### Step 3: Power On
 
@@ -83,6 +72,6 @@ Move the switch from the initial **OFF** position (left) to the **ON** position 
 
 ### Step 4: Initial Activation Confirmation
 
-A few seconds after activation, the device's status LED (**BLINKY**) will begin to flash, indicating that the startup sequence has begun. Refer to [6. Datalogger Operation](6-Datalogger-Operation) for interpreting the LED patterns.
+A few seconds after activation, the device's **STATUS LED** will begin to flash, indicating that the startup sequence has begun. Refer to [6. Datalogger Operation](6-Datalogger-Operation) for interpreting the LED patterns.
 
 ---
