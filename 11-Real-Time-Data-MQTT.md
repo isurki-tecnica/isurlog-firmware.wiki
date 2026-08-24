@@ -158,7 +158,7 @@ This payload contains a timestamp followed by four sensor readings. The client a
 
 ## 11.6 Reference Implementation
 
-A complete Python script demonstrating the connection, subscription, payload decoding, and a **live-updating dashboard** is provided in the accompanying file: **[isurlog_mqtt_example.py](https://github.com/isurki-tecnica/isurlog-firmware/blob/main/data_integration/isurlog_mqtt_example.py)**.
+A complete Python script demonstrating the connection, subscription, payload decoding, and a **live-updating dashboard** is provided in the accompanying file: **[isurlog_mqtt_demo.py](https://github.com/isurki-tecnica/isurlog-firmware/blob/main/data_integration/isurlog_mqtt_demo.py)**.
 
 > **Dependency Note:** The script requires the accompanying library file, **`IsurlogLPP.py`**, to handle the decoding and calculation of sensor values from the raw Cayenne LPP payload format. Both files must be present in the same directory for the example to run.
 
@@ -168,7 +168,7 @@ A device is only ever **one** connectivity type, so the script subscribes to a s
 
 The script's connection parameters are pre-filled with a **public, read-only demo** so you can run it immediately, before contacting support for your own credentials:
 
-* **Device:** `c-866`, an NB-IoT device (`DEVICE_TYPE = "nb-iot"`) — the same public demo device used in [10.5 Reference Implementation](10-Historical-Data-InfluxDB#105-reference-implementation).
+* **Device:** `c-866`, an NB-IoT device (`DEVICE_TYPE = "nb-iot"`) — the same public demo device used in [10.5 Reference Implementation](10-Historical-Data-InfluxDB#105-reference-implementation), with a Modbus soil probe (S-Soil MTEC-02B) wired to it.
 * **Topic:** `isurlog/datos/c-866` — subscription is restricted to this device's own topic only, it cannot receive any other client's data.
 
 To run it, from inside `data_integration/`:
@@ -177,14 +177,18 @@ To run it, from inside `data_integration/`:
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
-python isurlog_mqtt_example.py
+python isurlog_mqtt_demo.py
 ```
 
 When you're done: `deactivate`.
 
 ### Live Dashboard
 
-In addition to printing every decoded message as it arrives, the script opens the **same 2×2 dashboard layout** as the InfluxDB reference implementation (battery, internal temperature/humidity, NB-IoT signal quality) — except here it's fed **live** by the MQTT stream instead of a one-off historical query, with new points appearing as they're received (redrawn every 2 seconds). This works by:
+In addition to printing every decoded message as it arrives, the script opens the **same dashboard layout** as the InfluxDB reference implementation — two large panels on top for the soil probe (**Soil — Irrigation**: VWC/EC, **Soil — Diagnostics**: Temperature/Epsilon), three smaller ones below for the device's own housekeeping metrics (battery, internal temperature/humidity, NB-IoT signal quality) — except here it's fed **live** by the MQTT stream instead of a one-off historical query, with new points appearing as they're received (redrawn every 2 seconds).
+
+<img width="800" alt="image" src="images/11-mqtt-live-dashboard.png" />
+
+This works by:
 
 1. Keeping a small in-memory buffer (the last 200 points) per field.
 2. Appending to the right buffer inside the MQTT `on_message` callback as each payload is decoded.

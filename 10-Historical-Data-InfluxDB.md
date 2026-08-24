@@ -55,7 +55,7 @@ This section provides the mapping between the physical and virtual inputs of the
 
 ## 10.5 Reference Implementation
 
-A complete Python script demonstrating how to connect to the InfluxDB API, query historical values for a device, print them as a table, and chart the results is provided in the accompanying file: **[influx_query_example.py](https://github.com/isurki-tecnica/isurlog-firmware/blob/main/data_integration/influx_query_example.py)**.
+A complete Python script demonstrating how to connect to the InfluxDB API, query historical values for a device, print them as a table, and chart the results is provided in the accompanying file: **[isurlog_influx_demo.py](https://github.com/isurki-tecnica/isurlog-firmware/blob/main/data_integration/isurlog_influx_demo.py)**.
 
 ### Try It Instantly — No Credentials Needed
 
@@ -65,7 +65,7 @@ The script's connection parameters are pre-filled with a **public, read-only dem
 * **Device (`isurlog_id`):** `c-866`
 * **Access:** read-only, scoped to this bucket only — it cannot read any other client's data.
 
-This demo device reports: accelerometer (X/Y/Z), internal temperature and humidity, battery voltage, battery C-rate, and NB-IoT signal quality (RSRQ/RSRP) — so it exercises most of the field keys in the table above.
+This demo device reports: accelerometer (X/Y/Z), internal temperature and humidity, battery voltage, battery C-rate, NB-IoT signal quality (RSRQ/RSRP), and — via a Modbus soil probe (S-Soil MTEC-02B) wired to it — soil temperature, moisture (VWC), electrical conductivity (EC), and raw dielectric permittivity (Epsilon), so it exercises most of the field keys in the table above.
 
 To run it, from inside `data_integration/`, using a virtual environment (standard practice, and required on newer Debian/Ubuntu-based systems such as WSL, which block system-wide `pip install`):
 
@@ -73,7 +73,7 @@ To run it, from inside `data_integration/`, using a virtual environment (standar
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
-python influx_query_example.py
+python isurlog_influx_demo.py
 ```
 
 When you're done:
@@ -82,13 +82,14 @@ When you're done:
 deactivate
 ```
 
-This prints a table of the last 7 days of readings and opens a **single window with a 2×2 dashboard** (via `matplotlib`), instead of one pop-up per chart:
+This prints a table of the last 7 days of readings and opens a **single window with a dashboard** (via `matplotlib`), instead of one pop-up per chart. The layout is two rows — the soil probe readings on top, larger, since they're the main point of this demo; the device's own housekeeping metrics below, smaller:
 
-1. *(reserved for future use)*
-2. **Battery** — voltage (`VoltageInput0`, left axis) vs. C-rate (`CRateInput0`, right axis).
-3. **Internal Temperature & Humidity** — `TemperatureSensor0` (left axis) vs. `HumiditySensor0` (right axis).
-4. **NB-IoT Network Quality** — RSRQ in dB (`ModemData0`, left axis) vs. RSRP in dBm (`ModemData1`, right axis).
+1. **Soil — Irrigation** *(large)* — moisture (`ModbusInput1`/VWC, left axis, %) vs. electrical conductivity (`ModbusInput2`/EC, right axis, µS/cm).
+2. **Soil — Diagnostics** *(large)* — soil temperature (`ModbusInput0`, left axis, °C) vs. raw dielectric permittivity (`ModbusInput3`/Epsilon, right axis — dimensionless, it's a ratio of two permittivities so it has no unit).
+3. **Battery** *(small)* — voltage (`VoltageInput0`, left axis) vs. C-rate (`CRateInput0`, right axis).
+4. **Internal Temperature & Humidity** *(small)* — `TemperatureSensor0` (left axis) vs. `HumiditySensor0` (right axis).
+5. **NB-IoT Network Quality** *(small)* — RSRQ in dB (`ModemData0`, left axis) vs. RSRP in dBm (`ModemData1`, right axis).
 
-Each chart plots two fields with independent Y-axes (left/right), since they're normally on very different scales. The underlying `_plot_dual_axis()` helper can be reused to build additional charts for any other `_field` key from **10.4 Data Schema**.
+Each chart plots two fields with independent Y-axes (left/right), since they're normally on very different scales. The underlying `_plot_dual_axis()` helper can be reused to build additional charts for any other `_field` key from **10.4 Data Schema**. The uneven panel sizes are built with `matplotlib`'s `GridSpec` (rather than a uniform `plt.subplots()` grid) so the two large panels can each span what would otherwise be 1.5 columns of a plain 3-column layout.
 
 To query your **own** devices, replace `URL`, `TOKEN`, and `BUCKET` at the top of the script with the private credentials Isurki provides you (see **10.3 Connection Parameters**).
