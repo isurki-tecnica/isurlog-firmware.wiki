@@ -15,7 +15,7 @@ Identify the necessary buttons and the serial programming port (UART) on the **I
 * **Buttons:** RESET and BOOT.
 * **Programming Port:** The UART port, labeled "**ESP**".
 
-<img width="740" alt="image" src="https://github.com/user-attachments/assets/3c297e65-4cca-4e3c-b5f1-83ddf778e8f6" />
+<img width="740" alt="image" src="images/3fw-flashing-esp-uart-port.jpg" />
 
 ## 3.2 Flashing the Firmware Core (firmware.bin)
 

@@ -41,3 +41,8 @@
 * [10. Historical Data (InfluxDB)](10-Historical-Data-InfluxDB) 
 * [11. Real-Time Data (MQTT)](11-Real-Time-Data-MQTT) 
 * [12. Remote Configuration API (Downlink)](12-Remote-Configuration-API-(Downlink)) 🚧
+
+## 🩺 MODULE D: TROUBLESHOOTING
+*(Common Problems and Fixes)*
+
+* [Troubleshooting](Troubleshooting)
