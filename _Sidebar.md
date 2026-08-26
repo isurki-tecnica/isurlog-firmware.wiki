@@ -1,4 +1,4 @@
-🚀 **[This wiki has moved →](https://isurki-tecnica.github.io/isurlog-firmware/)** (archived)
+🚀 **[This wiki has moved →](https://isurlog.isurki.com/)** (archived)
 
 # 📖 Index ISURLOG Documentation
 
