@@ -1,4 +1,4 @@
-🚀 **[This wiki has moved →](https://isurlog.isurki.com/)** (archived)
+🚀 **[This wiki has moved →](https://docs.isurlog.isurki.com/)** (archived)
 
 # 📖 Index ISURLOG Documentation
 

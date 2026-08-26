@@ -2,7 +2,7 @@
 
 > 🚀 **This wiki has moved and is now archived.**
 >
-> The current, up-to-date documentation lives at **[ISURLOG Docs](https://isurlog.isurki.com/)** — hardware, firmware, data integration, power consumption & battery life (including an interactive calculator), and troubleshooting, all in one place. This wiki is kept as a frozen snapshot and is no longer updated.
+> The current, up-to-date documentation lives at **[ISURLOG Docs](https://docs.isurlog.isurki.com/)** — hardware, firmware, data integration, power consumption & battery life (including an interactive calculator), and troubleshooting, all in one place. This wiki is kept as a frozen snapshot and is no longer updated.
 
 The ISURLOG datalogger is a highly versatile **ESP32-based** device that integrates multiple functionalities for data acquisition and logging in diverse environments. It is a complete and efficient solution for monitoring industrial signals (4-20mA, Modbus RS485, PT100) with advanced connectivity (NB-IoT/LoRaWAN, Wi-Fi, and Bluetooth).
 This datalogger runs on an **optimized MicroPython firmware** for low power consumption ($20\mu A$ in sleep mode), making it ideal for battery-powered applications.
